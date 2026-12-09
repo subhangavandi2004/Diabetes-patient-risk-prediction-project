@@ -1,0 +1,769 @@
+Pregnancies,Glucose,BloodPressure,SkinThickness,Insulin,BMI,DiabetesPedigreeFunction,Age,Outcome,Insulin_missing,SkinThickness_missing,AgeGroup,BMICategory,GlucoseBand,Glucose_BMI,Risk_Score,Split,Risk_Band,Actual
+6,148.0,72.0,35.0,,33.6,0.627,50,1,1,0,41-50,Obese,High,49.728,0.8578,Train,High,Diabetes
+1,85.0,66.0,29.0,,26.6,0.351,31,0,1,0,31-40,Overweight,Normal,22.61,0.0739,Train,Low,No diabetes
+8,183.0,64.0,,,23.3,0.672,32,1,1,1,31-40,Normal,High,42.639,0.8824,Train,High,Diabetes
+1,89.0,66.0,23.0,94.0,28.1,0.167,21,0,0,0,21-30,Overweight,Normal,25.009,0.0496,Test,Low,No diabetes
+0,137.0,40.0,35.0,168.0,43.1,2.288,33,1,0,0,31-40,Obese,High,59.047,0.9367,Train,High,Diabetes
+5,116.0,74.0,,,25.6,0.201,30,0,1,1,21-30,Overweight,Elevated,29.696000000000005,0.2195,Train,Low,No diabetes
+3,78.0,50.0,32.0,88.0,31.0,0.248,26,1,0,0,21-30,Obese,Normal,24.18,0.065,Test,Low,Diabetes
+10,115.0,,,,35.3,0.134,29,0,1,1,21-30,Obese,Elevated,40.595,0.5477,Train,Medium,No diabetes
+2,197.0,70.0,45.0,543.0,30.5,0.158,53,1,0,0,51+,Obese,High,60.085,0.8949,Train,High,Diabetes
+8,125.0,96.0,,,,0.232,54,1,1,1,51+,,Elevated,,0.6086,Train,Medium,Diabetes
+4,110.0,92.0,,,37.6,0.191,30,0,1,1,21-30,Obese,Elevated,41.36,0.4006,Train,Medium,No diabetes
+10,168.0,74.0,,,38.0,0.537,34,1,1,1,31-40,Obese,High,63.84,0.9542,Train,High,Diabetes
+10,139.0,80.0,,,27.1,1.441,57,0,1,1,51+,Overweight,High,37.669000000000004,0.8677,Train,High,No diabetes
+1,189.0,60.0,23.0,846.0,30.1,0.398,59,1,0,0,51+,Obese,High,56.889,0.8742,Test,High,Diabetes
+5,166.0,72.0,19.0,175.0,25.8,0.587,51,1,0,0,51+,Overweight,High,42.828,0.7516,Train,High,Diabetes
+7,100.0,,,,30.0,0.484,32,1,1,1,31-40,Overweight,Normal,30.0,0.2835,Train,Low,Diabetes
+0,118.0,84.0,47.0,230.0,45.8,0.551,31,1,0,0,31-40,Obese,Elevated,54.044,0.6105,Train,Medium,Diabetes
+7,107.0,74.0,,,29.6,0.254,31,1,1,1,31-40,Overweight,Elevated,31.672000000000004,0.284,Test,Low,Diabetes
+1,103.0,30.0,38.0,83.0,43.3,0.183,33,0,0,0,31-40,Obese,Elevated,44.599,0.3828,Train,Medium,No diabetes
+1,115.0,70.0,30.0,96.0,34.6,0.529,32,1,0,0,31-40,Obese,Elevated,39.79,0.3254,Train,Low,Diabetes
+3,126.0,88.0,41.0,235.0,39.3,0.704,27,0,0,0,21-30,Obese,High,49.517999999999994,0.617,Train,Medium,No diabetes
+8,99.0,84.0,,,35.4,0.388,50,0,1,1,41-50,Obese,Normal,35.046,0.4592,Train,Medium,No diabetes
+7,196.0,90.0,,,39.8,0.451,41,1,1,1,41-50,Obese,High,78.008,0.9817,Train,High,Diabetes
+9,119.0,80.0,35.0,,29.0,0.263,29,1,1,0,21-30,Overweight,Elevated,34.51,0.4567,Train,Medium,Diabetes
+11,143.0,94.0,33.0,146.0,36.6,0.254,51,1,0,0,51+,Obese,High,52.338,0.8349,Test,High,Diabetes
+10,125.0,70.0,26.0,115.0,31.1,0.205,41,1,0,0,41-50,Obese,Elevated,38.875,0.5218,Train,Medium,Diabetes
+7,147.0,76.0,,,39.4,0.257,43,1,1,1,41-50,Obese,High,57.918,0.8665,Train,High,Diabetes
+1,97.0,66.0,15.0,140.0,23.2,0.487,22,0,0,0,21-30,Normal,Normal,22.504,0.0544,Train,Low,No diabetes
+13,145.0,82.0,19.0,110.0,22.2,0.245,57,0,0,0,51+,Normal,High,32.19,0.6206,Train,Medium,No diabetes
+5,117.0,92.0,,,34.1,0.337,38,0,1,1,31-40,Obese,Elevated,39.897000000000006,0.4652,Train,Medium,No diabetes
+5,109.0,75.0,26.0,,36.0,0.546,60,0,1,0,51+,Obese,Elevated,39.24,0.603,Train,Medium,No diabetes
+3,158.0,76.0,36.0,245.0,31.6,0.851,28,1,0,0,21-30,Obese,High,49.928000000000004,0.7544,Train,High,Diabetes
+3,88.0,58.0,11.0,54.0,24.8,0.267,22,0,0,0,21-30,Normal,Normal,21.824,0.0468,Test,Low,No diabetes
+6,92.0,92.0,,,19.9,0.188,28,0,1,1,21-30,Normal,Normal,18.308,0.0562,Train,Low,No diabetes
+10,122.0,78.0,31.0,,27.6,0.512,45,0,1,0,41-50,Overweight,Elevated,33.672000000000004,0.5886,Train,Medium,No diabetes
+4,103.0,60.0,33.0,192.0,24.0,0.966,33,0,0,0,31-40,Normal,Elevated,24.72,0.1733,Train,Low,No diabetes
+11,138.0,76.0,,,33.2,0.42,35,0,1,1,31-40,Obese,High,45.816,0.7925,Train,High,No diabetes
+9,102.0,76.0,37.0,,32.9,0.665,46,1,1,0,41-50,Obese,Elevated,33.558,0.5453,Train,Medium,Diabetes
+2,90.0,68.0,42.0,,38.2,0.503,27,1,1,0,21-30,Obese,Normal,34.38,0.294,Test,Low,Diabetes
+4,111.0,72.0,47.0,207.0,37.1,1.39,56,1,0,0,51+,Obese,Elevated,41.181000000000004,0.7004,Train,High,Diabetes
+3,180.0,64.0,25.0,70.0,34.0,0.271,26,0,0,0,21-30,Obese,High,61.2,0.8472,Train,High,No diabetes
+7,133.0,84.0,,,40.2,0.696,37,0,1,1,31-40,Obese,High,53.466,0.8467,Train,High,No diabetes
+7,106.0,92.0,18.0,,22.7,0.235,48,0,1,0,41-50,Normal,Elevated,24.061999999999998,0.1961,Test,Low,No diabetes
+9,171.0,110.0,24.0,240.0,45.4,0.721,54,1,0,0,51+,Obese,High,77.634,0.9793,Train,High,Diabetes
+7,159.0,64.0,,,27.4,0.294,40,0,1,1,31-40,Overweight,High,43.565999999999995,0.7537,Test,High,No diabetes
+0,180.0,66.0,39.0,,42.0,1.893,25,1,1,0,21-30,Obese,High,75.6,0.985,Train,High,Diabetes
+1,146.0,56.0,,,29.7,0.564,29,0,1,1,21-30,Overweight,High,43.361999999999995,0.5776,Train,Medium,No diabetes
+2,71.0,70.0,27.0,,28.0,0.586,22,0,1,0,21-30,Overweight,Normal,19.88,0.0603,Train,Low,No diabetes
+7,103.0,66.0,32.0,,39.1,0.344,31,1,1,0,31-40,Obese,Elevated,40.273,0.5439,Train,Medium,Diabetes
+7,105.0,,,,,0.305,24,0,1,1,21-30,,Elevated,,0.3187,Train,Low,No diabetes
+1,103.0,80.0,11.0,82.0,19.4,0.491,22,0,0,0,21-30,Normal,Elevated,19.982,0.0452,Train,Low,No diabetes
+1,101.0,50.0,15.0,36.0,24.2,0.526,26,0,0,0,21-30,Normal,Elevated,24.441999999999997,0.08,Train,Low,No diabetes
+5,88.0,66.0,21.0,23.0,24.4,0.342,30,0,0,0,21-30,Normal,Normal,21.471999999999998,0.0653,Train,Low,No diabetes
+8,176.0,90.0,34.0,300.0,33.7,0.467,58,1,0,0,51+,Obese,High,59.312000000000005,0.931,Train,High,Diabetes
+7,150.0,66.0,42.0,342.0,34.7,0.718,42,0,0,0,41-50,Obese,High,52.05,0.8389,Train,High,No diabetes
+1,73.0,50.0,10.0,,23.0,0.248,21,0,1,0,21-30,Normal,Normal,16.79,0.0262,Train,Low,No diabetes
+7,187.0,68.0,39.0,304.0,37.7,0.254,41,1,0,0,41-50,Obese,High,70.49900000000001,0.9519,Train,High,Diabetes
+0,100.0,88.0,60.0,110.0,46.8,0.962,31,0,0,0,31-40,Obese,Normal,46.8,0.5628,Train,Medium,No diabetes
+0,146.0,82.0,,,40.5,1.781,44,0,1,1,41-50,Obese,High,59.13,0.9323,Train,High,No diabetes
+0,105.0,64.0,41.0,142.0,41.5,0.173,22,0,0,0,21-30,Obese,Elevated,43.575,0.2792,Train,Low,No diabetes
+2,84.0,,,,,0.304,21,0,1,1,21-30,,Normal,,0.0992,Train,Low,No diabetes
+8,133.0,72.0,,,32.9,0.27,39,1,1,1,31-40,Obese,High,43.757,0.6691,Train,High,Diabetes
+5,44.0,62.0,,,25.0,0.587,36,0,1,1,31-40,Normal,Normal,11.0,0.0229,Test,Low,No diabetes
+2,141.0,58.0,34.0,128.0,25.4,0.699,24,0,0,0,21-30,Overweight,High,35.81399999999999,0.3868,Train,Medium,No diabetes
+7,114.0,66.0,,,32.8,0.258,42,1,1,1,41-50,Obese,Elevated,37.391999999999996,0.4673,Test,Medium,Diabetes
+5,99.0,74.0,27.0,,29.0,0.203,32,0,1,0,31-40,Overweight,Normal,28.71,0.1939,Train,Low,No diabetes
+0,109.0,88.0,30.0,,32.5,0.855,38,1,1,0,31-40,Obese,Elevated,35.425,0.3703,Train,Medium,Diabetes
+2,109.0,92.0,,,42.7,0.845,54,0,1,1,51+,Obese,Elevated,46.543,0.6949,Train,High,No diabetes
+1,95.0,66.0,13.0,38.0,19.6,0.334,25,0,0,0,21-30,Normal,Normal,18.62,0.0318,Train,Low,No diabetes
+4,146.0,85.0,27.0,100.0,28.9,0.189,27,0,0,0,21-30,Overweight,High,42.193999999999996,0.4513,Train,Medium,No diabetes
+2,100.0,66.0,20.0,90.0,32.9,0.867,28,1,0,0,21-30,Obese,Normal,32.9,0.2424,Train,Low,Diabetes
+5,139.0,64.0,35.0,140.0,28.6,0.411,26,0,0,0,21-30,Overweight,High,39.754,0.4653,Train,Medium,No diabetes
+13,126.0,90.0,,,43.4,0.583,42,1,1,1,41-50,Obese,High,54.684,0.9142,Train,High,Diabetes
+4,129.0,86.0,20.0,270.0,35.1,0.231,23,0,0,0,21-30,Obese,High,45.279,0.4328,Train,Medium,No diabetes
+1,79.0,75.0,30.0,,32.0,0.396,22,0,1,0,21-30,Obese,Normal,25.28,0.0917,Train,Low,No diabetes
+1,,48.0,20.0,,24.7,0.14,22,0,1,0,21-30,Normal,,,0.1475,Test,Low,No diabetes
+7,62.0,78.0,,,32.6,0.391,41,0,1,1,41-50,Obese,Normal,20.212,0.1038,Train,Low,No diabetes
+5,95.0,72.0,33.0,,37.7,0.37,27,0,1,0,21-30,Obese,Normal,35.815000000000005,0.365,Train,Medium,No diabetes
+0,131.0,,,,43.2,0.27,26,1,1,1,21-30,Obese,High,56.592000000000006,0.6604,Test,High,Diabetes
+2,112.0,66.0,22.0,,25.0,0.307,24,0,1,0,21-30,Normal,Elevated,28.0,0.1612,Train,Low,No diabetes
+3,113.0,44.0,13.0,,22.4,0.14,22,0,1,0,21-30,Normal,Elevated,25.311999999999998,0.1283,Train,Low,No diabetes
+2,74.0,,,,,0.102,22,0,1,1,21-30,,Normal,,0.0577,Test,Low,No diabetes
+7,83.0,78.0,26.0,71.0,29.3,0.767,36,0,0,0,31-40,Overweight,Normal,24.319000000000003,0.1586,Test,Low,No diabetes
+0,101.0,65.0,28.0,,24.6,0.237,22,0,1,0,21-30,Normal,Elevated,24.846000000000004,0.0806,Test,Low,No diabetes
+5,137.0,108.0,,,48.8,0.227,37,1,1,1,31-40,Obese,High,66.856,0.8859,Train,High,Diabetes
+2,110.0,74.0,29.0,125.0,32.4,0.698,27,0,0,0,21-30,Obese,Elevated,35.64,0.2735,Train,Low,No diabetes
+13,106.0,72.0,54.0,,36.6,0.178,45,0,1,0,41-50,Obese,Elevated,38.79600000000001,0.6754,Test,High,No diabetes
+2,100.0,68.0,25.0,71.0,38.5,0.324,26,0,0,0,21-30,Obese,Normal,38.5,0.2535,Test,Low,No diabetes
+15,136.0,70.0,32.0,110.0,37.1,0.153,43,1,0,0,41-50,Obese,High,50.456,0.8445,Test,High,Diabetes
+1,107.0,68.0,19.0,,26.5,0.165,24,0,1,0,21-30,Overweight,Elevated,28.355,0.1252,Test,Low,No diabetes
+1,80.0,55.0,,,19.1,0.258,21,0,1,1,21-30,Normal,Normal,15.28,0.0205,Train,Low,No diabetes
+4,123.0,80.0,15.0,176.0,32.0,0.443,34,0,0,0,31-40,Obese,Elevated,39.36,0.3845,Train,Medium,No diabetes
+7,81.0,78.0,40.0,48.0,46.7,0.261,42,0,0,0,41-50,Obese,Normal,37.827000000000005,0.4349,Train,Medium,No diabetes
+4,134.0,72.0,,,23.8,0.277,60,1,1,1,51+,Normal,High,31.892000000000003,0.4109,Train,Medium,Diabetes
+2,142.0,82.0,18.0,64.0,24.7,0.761,21,0,0,0,21-30,Normal,High,35.074,0.3641,Test,Medium,No diabetes
+6,144.0,72.0,27.0,228.0,33.9,0.255,40,0,0,0,31-40,Obese,High,48.815999999999995,0.6739,Train,High,No diabetes
+2,92.0,62.0,28.0,,31.6,0.13,24,0,1,0,21-30,Obese,Normal,29.072000000000003,0.1302,Train,Low,No diabetes
+1,71.0,48.0,18.0,76.0,20.4,0.323,22,0,0,0,21-30,Normal,Normal,14.483999999999998,0.0134,Train,Low,No diabetes
+6,93.0,50.0,30.0,64.0,28.7,0.356,23,0,0,0,21-30,Overweight,Normal,26.691,0.1276,Train,Low,No diabetes
+1,122.0,90.0,51.0,220.0,49.7,0.325,31,1,0,0,31-40,Obese,Elevated,60.63400000000001,0.7124,Train,High,Diabetes
+1,163.0,72.0,,,39.0,1.222,33,1,1,1,31-40,Obese,High,63.57,0.931,Train,High,Diabetes
+1,151.0,60.0,,,26.1,0.179,22,0,1,1,21-30,Overweight,High,39.411,0.4174,Train,Medium,No diabetes
+0,125.0,96.0,,,22.5,0.262,21,0,1,1,21-30,Normal,Elevated,28.125,0.1301,Train,Low,No diabetes
+1,81.0,72.0,18.0,40.0,26.6,0.283,24,0,0,0,21-30,Overweight,Normal,21.546,0.0355,Train,Low,No diabetes
+2,85.0,65.0,,,39.6,0.93,27,0,1,1,21-30,Obese,Normal,33.66,0.3374,Train,Medium,No diabetes
+1,126.0,56.0,29.0,152.0,28.7,0.801,21,0,0,0,21-30,Overweight,High,36.162,0.3156,Train,Low,No diabetes
+1,96.0,122.0,,,22.4,0.207,27,0,1,1,21-30,Normal,Normal,21.503999999999998,0.0469,Train,Low,No diabetes
+4,144.0,58.0,28.0,140.0,29.5,0.287,37,0,0,0,31-40,Overweight,High,42.48,0.521,Train,Medium,No diabetes
+3,83.0,58.0,31.0,18.0,34.3,0.336,25,0,0,0,21-30,Obese,Normal,28.468999999999998,0.1132,Train,Low,No diabetes
+0,95.0,85.0,25.0,36.0,37.4,0.247,24,1,0,0,21-30,Obese,Normal,35.53,0.1474,Train,Low,Diabetes
+3,171.0,72.0,33.0,135.0,33.3,0.199,24,1,0,0,21-30,Obese,High,56.94299999999999,0.7628,Train,High,Diabetes
+8,155.0,62.0,26.0,495.0,34.0,0.543,46,1,0,0,41-50,Obese,High,52.7,0.8511,Train,High,Diabetes
+1,89.0,76.0,34.0,37.0,31.2,0.192,23,0,0,0,21-30,Obese,Normal,27.767999999999997,0.0707,Test,Low,No diabetes
+4,76.0,62.0,,,34.0,0.391,25,0,1,1,21-30,Obese,Normal,25.84,0.1252,Train,Low,No diabetes
+7,160.0,54.0,32.0,175.0,30.5,0.588,39,1,0,0,31-40,Obese,High,48.8,0.8149,Train,High,Diabetes
+4,146.0,92.0,,,31.2,0.539,61,1,1,1,51+,Obese,High,45.552,0.752,Test,High,Diabetes
+5,124.0,74.0,,,34.0,0.22,38,1,1,1,31-40,Obese,Elevated,42.16,0.5169,Test,Medium,Diabetes
+5,78.0,48.0,,,33.7,0.654,25,0,1,1,21-30,Obese,Normal,26.286000000000005,0.1822,Train,Low,No diabetes
+4,97.0,60.0,23.0,,28.2,0.443,22,0,1,0,21-30,Overweight,Normal,27.354,0.1713,Train,Low,No diabetes
+4,99.0,76.0,15.0,51.0,23.2,0.223,21,0,0,0,21-30,Normal,Normal,22.967999999999996,0.0613,Train,Low,No diabetes
+0,162.0,76.0,56.0,100.0,53.2,0.759,25,1,0,0,21-30,Obese,High,86.184,0.9583,Train,High,Diabetes
+6,111.0,64.0,39.0,,34.2,0.26,24,0,1,0,21-30,Obese,Elevated,37.962,0.4277,Train,Medium,No diabetes
+2,107.0,74.0,30.0,100.0,33.6,0.404,23,0,0,0,21-30,Obese,Elevated,35.952000000000005,0.2146,Train,Low,No diabetes
+5,132.0,80.0,,,26.8,0.186,69,0,1,1,51+,Overweight,High,35.376,0.4997,Train,Medium,No diabetes
+0,113.0,76.0,,,33.3,0.278,23,1,1,1,21-30,Obese,Elevated,37.629,0.2416,Test,Low,Diabetes
+1,88.0,30.0,42.0,99.0,55.0,0.496,26,1,0,0,21-30,Obese,Normal,48.4,0.594,Train,Medium,Diabetes
+3,120.0,70.0,30.0,135.0,42.9,0.452,30,0,0,0,21-30,Obese,Elevated,51.48,0.6137,Train,Medium,No diabetes
+1,118.0,58.0,36.0,94.0,33.3,0.261,23,0,0,0,21-30,Obese,Elevated,39.294,0.2535,Test,Low,No diabetes
+1,117.0,88.0,24.0,145.0,34.5,0.403,40,1,0,0,31-40,Obese,Elevated,40.365,0.3244,Train,Low,Diabetes
+0,105.0,84.0,,,27.9,0.741,62,1,1,1,51+,Overweight,Elevated,29.295,0.2507,Train,Low,Diabetes
+4,173.0,70.0,14.0,168.0,29.7,0.361,33,1,0,0,31-40,Overweight,High,51.38099999999999,0.7736,Train,High,Diabetes
+9,122.0,56.0,,,33.3,1.114,33,1,1,1,31-40,Obese,Elevated,40.626,0.764,Train,High,Diabetes
+3,170.0,64.0,37.0,225.0,34.5,0.356,30,1,0,0,21-30,Obese,High,58.65,0.8177,Train,High,Diabetes
+8,84.0,74.0,31.0,,38.3,0.457,39,0,1,0,31-40,Obese,Normal,32.172,0.4094,Train,Medium,No diabetes
+2,96.0,68.0,13.0,49.0,21.1,0.647,26,0,0,0,21-30,Normal,Normal,20.256,0.0571,Train,Low,No diabetes
+2,125.0,60.0,20.0,140.0,33.8,0.088,31,0,0,0,31-40,Obese,Elevated,42.25,0.3254,Train,Low,No diabetes
+0,100.0,70.0,26.0,50.0,30.8,0.597,21,0,0,0,21-30,Obese,Normal,30.8,0.127,Train,Low,No diabetes
+0,93.0,60.0,25.0,92.0,28.7,0.532,22,0,0,0,21-30,Overweight,Normal,26.691,0.0787,Train,Low,No diabetes
+0,129.0,80.0,,,31.2,0.703,29,0,1,1,21-30,Obese,High,40.248,0.4372,Train,Medium,No diabetes
+5,105.0,72.0,29.0,325.0,36.9,0.159,28,0,0,0,21-30,Obese,Elevated,38.745,0.292,Test,Low,No diabetes
+3,128.0,78.0,,,21.1,0.268,55,0,1,1,51+,Normal,High,27.008000000000003,0.252,Test,Low,No diabetes
+5,106.0,82.0,30.0,,39.5,0.286,38,0,1,0,31-40,Obese,Elevated,41.87,0.5286,Train,Medium,No diabetes
+2,108.0,52.0,26.0,63.0,32.5,0.318,22,0,0,0,21-30,Obese,Elevated,35.1,0.1959,Train,Low,No diabetes
+10,108.0,66.0,,,32.4,0.272,42,1,1,1,41-50,Obese,Elevated,34.992,0.4814,Train,Medium,Diabetes
+4,154.0,62.0,31.0,284.0,32.8,0.237,23,0,0,0,21-30,Obese,High,50.512,0.6396,Test,Medium,No diabetes
+0,102.0,75.0,23.0,,,0.572,21,0,1,0,21-30,,Elevated,,0.2127,Train,Low,No diabetes
+9,57.0,80.0,37.0,,32.8,0.096,41,0,1,0,41-50,Obese,Normal,18.695999999999998,0.0955,Train,Low,No diabetes
+2,106.0,64.0,35.0,119.0,30.5,1.4,34,0,0,0,31-40,Obese,Elevated,32.33,0.3673,Train,Medium,No diabetes
+5,147.0,78.0,,,33.7,0.218,65,0,1,1,51+,Obese,High,49.53900000000001,0.7873,Train,High,No diabetes
+2,90.0,70.0,17.0,,27.3,0.085,22,0,1,0,21-30,Overweight,Normal,24.57,0.0727,Train,Low,No diabetes
+1,136.0,74.0,50.0,204.0,37.4,0.399,24,0,0,0,21-30,Obese,High,50.864,0.5457,Train,Medium,No diabetes
+4,114.0,65.0,,,21.9,0.432,37,0,1,1,31-40,Normal,Elevated,24.965999999999998,0.1805,Train,Low,No diabetes
+9,156.0,86.0,28.0,155.0,34.3,1.189,42,1,0,0,41-50,Obese,High,53.507999999999996,0.9211,Train,High,Diabetes
+1,153.0,82.0,42.0,485.0,40.6,0.687,23,0,0,0,21-30,Obese,High,62.118,0.8009,Test,High,No diabetes
+8,188.0,78.0,,,47.9,0.137,43,1,1,1,41-50,Obese,High,90.05199999999999,0.9876,Train,High,Diabetes
+7,152.0,88.0,44.0,,50.0,0.337,36,1,1,0,31-40,Obese,High,76.0,0.9642,Train,High,Diabetes
+2,99.0,52.0,15.0,94.0,24.6,0.637,21,0,0,0,21-30,Normal,Normal,24.354,0.0874,Train,Low,No diabetes
+1,109.0,56.0,21.0,135.0,25.2,0.833,23,0,0,0,21-30,Overweight,Elevated,27.467999999999996,0.1441,Train,Low,No diabetes
+2,88.0,74.0,19.0,53.0,29.0,0.229,22,0,0,0,21-30,Overweight,Normal,25.52,0.0607,Test,Low,No diabetes
+17,163.0,72.0,41.0,114.0,40.9,0.817,47,1,0,0,41-50,Obese,High,66.667,0.9833,Train,High,Diabetes
+4,151.0,90.0,38.0,,29.7,0.294,36,0,1,0,31-40,Overweight,High,44.847,0.6776,Train,High,No diabetes
+7,102.0,74.0,40.0,105.0,37.2,0.204,45,0,0,0,41-50,Obese,Elevated,37.944,0.3898,Train,Medium,No diabetes
+0,114.0,80.0,34.0,285.0,44.2,0.167,27,0,0,0,21-30,Obese,Elevated,50.388000000000005,0.4228,Test,Medium,No diabetes
+2,100.0,64.0,23.0,,29.7,0.368,21,0,1,0,21-30,Overweight,Normal,29.7,0.1668,Test,Low,No diabetes
+0,131.0,88.0,,,31.6,0.743,32,1,1,1,31-40,Obese,High,41.396,0.4817,Test,Medium,Diabetes
+6,104.0,74.0,18.0,156.0,29.9,0.722,41,1,0,0,41-50,Overweight,Elevated,31.096,0.2981,Train,Low,Diabetes
+3,148.0,66.0,25.0,,32.5,0.256,22,0,1,0,21-30,Obese,High,48.1,0.6518,Train,Medium,No diabetes
+4,120.0,68.0,,,29.6,0.709,34,0,1,1,31-40,Overweight,Elevated,35.52,0.4397,Train,Medium,No diabetes
+4,110.0,66.0,,,31.9,0.471,29,0,1,1,21-30,Obese,Elevated,35.09,0.3346,Train,Medium,No diabetes
+3,111.0,90.0,12.0,78.0,28.4,0.495,29,0,0,0,21-30,Overweight,Elevated,31.523999999999997,0.1853,Train,Low,No diabetes
+6,102.0,82.0,,,30.8,0.18,36,1,1,1,31-40,Obese,Elevated,31.416,0.244,Train,Low,Diabetes
+6,134.0,70.0,23.0,130.0,35.4,0.542,29,1,0,0,21-30,Obese,High,47.43599999999999,0.6495,Train,Medium,Diabetes
+2,87.0,,23.0,,28.9,0.773,25,0,1,0,21-30,Overweight,Normal,25.142999999999997,0.1418,Train,Low,No diabetes
+1,79.0,60.0,42.0,48.0,43.5,0.678,23,0,0,0,21-30,Obese,Normal,34.365,0.241,Train,Low,No diabetes
+2,75.0,64.0,24.0,55.0,29.7,0.37,33,0,0,0,31-40,Overweight,Normal,22.275,0.0536,Train,Low,No diabetes
+8,179.0,72.0,42.0,130.0,32.7,0.719,36,1,0,0,31-40,Obese,High,58.533,0.9333,Train,High,Diabetes
+6,85.0,78.0,,,31.2,0.382,42,0,1,1,41-50,Obese,Normal,26.52,0.1843,Train,Low,No diabetes
+0,129.0,110.0,46.0,130.0,67.1,0.319,26,1,0,0,21-30,Obese,High,86.559,0.942,Train,High,Diabetes
+5,143.0,78.0,,,45.0,0.19,47,0,1,1,41-50,Obese,High,64.35,0.8877,Train,High,No diabetes
+5,130.0,82.0,,,39.1,0.956,37,1,1,1,31-40,Obese,High,50.83,0.8186,Train,High,Diabetes
+6,87.0,80.0,,,23.2,0.084,32,0,1,1,31-40,Normal,Normal,20.183999999999997,0.064,Train,Low,No diabetes
+0,119.0,64.0,18.0,92.0,34.9,0.725,23,0,0,0,21-30,Obese,Elevated,41.53099999999999,0.358,Train,Medium,No diabetes
+1,,74.0,20.0,23.0,27.7,0.299,21,0,0,0,21-30,Overweight,,,0.1444,Train,Low,No diabetes
+5,73.0,60.0,,,26.8,0.268,27,0,1,1,21-30,Overweight,Normal,19.564,0.0567,Train,Low,No diabetes
+4,141.0,74.0,,,27.6,0.244,40,0,1,1,31-40,Overweight,High,38.916000000000004,0.5039,Train,Medium,No diabetes
+7,194.0,68.0,28.0,,35.9,0.745,41,1,1,0,41-50,Obese,High,69.646,0.9816,Test,High,Diabetes
+8,181.0,68.0,36.0,495.0,30.1,0.615,60,1,0,0,51+,Obese,High,54.481,0.9331,Train,High,Diabetes
+1,128.0,98.0,41.0,58.0,32.0,1.321,33,1,0,0,31-40,Obese,High,40.96,0.5562,Test,Medium,Diabetes
+8,109.0,76.0,39.0,114.0,27.9,0.64,31,1,0,0,31-40,Overweight,Elevated,30.410999999999998,0.3034,Train,Low,Diabetes
+5,139.0,80.0,35.0,160.0,31.6,0.361,25,1,0,0,21-30,Obese,High,43.92400000000001,0.5178,Train,Medium,Diabetes
+3,111.0,62.0,,,22.6,0.142,21,0,1,1,21-30,Normal,Elevated,25.086000000000002,0.1042,Test,Low,No diabetes
+9,123.0,70.0,44.0,94.0,33.1,0.374,40,0,0,0,31-40,Obese,Elevated,40.713,0.571,Train,Medium,No diabetes
+7,159.0,66.0,,,30.4,0.383,36,1,1,1,31-40,Obese,High,48.33599999999999,0.8112,Train,High,Diabetes
+11,135.0,,,,52.3,0.578,40,1,1,1,31-40,Obese,High,70.605,0.9695,Train,High,Diabetes
+8,85.0,55.0,20.0,,24.4,0.136,42,0,1,0,41-50,Normal,Normal,20.74,0.115,Train,Low,No diabetes
+5,158.0,84.0,41.0,210.0,39.4,0.395,29,1,0,0,21-30,Obese,High,62.251999999999995,0.8493,Train,High,Diabetes
+1,105.0,58.0,,,24.3,0.187,21,0,1,1,21-30,Normal,Elevated,25.515,0.085,Train,Low,No diabetes
+3,107.0,62.0,13.0,48.0,22.9,0.678,23,1,0,0,21-30,Normal,Elevated,24.502999999999997,0.1136,Train,Low,Diabetes
+4,109.0,64.0,44.0,99.0,34.8,0.905,26,1,0,0,21-30,Obese,Elevated,37.931999999999995,0.4232,Test,Medium,Diabetes
+4,148.0,60.0,27.0,318.0,30.9,0.15,29,1,0,0,21-30,Obese,High,45.732,0.5319,Test,Medium,Diabetes
+0,113.0,80.0,16.0,,31.0,0.874,21,0,1,0,21-30,Obese,Elevated,35.03,0.3227,Train,Low,No diabetes
+1,138.0,82.0,,,40.1,0.236,28,0,1,1,21-30,Obese,High,55.338,0.6668,Train,High,No diabetes
+0,108.0,68.0,20.0,,27.3,0.787,32,0,1,0,31-40,Overweight,Elevated,29.484,0.2261,Train,Low,No diabetes
+2,99.0,70.0,16.0,44.0,20.4,0.235,27,0,0,0,21-30,Normal,Normal,20.195999999999998,0.0418,Train,Low,No diabetes
+6,103.0,72.0,32.0,190.0,37.7,0.324,55,0,0,0,51+,Obese,Elevated,38.831,0.4424,Train,Medium,No diabetes
+5,111.0,72.0,28.0,,23.9,0.407,27,0,1,0,21-30,Normal,Elevated,26.528999999999996,0.2056,Test,Low,No diabetes
+8,196.0,76.0,29.0,280.0,37.5,0.605,57,1,0,0,51+,Obese,High,73.5,0.981,Train,High,Diabetes
+5,162.0,104.0,,,37.7,0.151,52,1,1,1,51+,Obese,High,61.074000000000005,0.8828,Train,High,Diabetes
+1,96.0,64.0,27.0,87.0,33.2,0.289,21,0,0,0,21-30,Obese,Normal,31.872000000000003,0.119,Train,Low,No diabetes
+7,184.0,84.0,33.0,,35.5,0.355,41,1,1,0,41-50,Obese,High,65.32,0.9582,Train,High,Diabetes
+2,81.0,60.0,22.0,,27.7,0.29,25,0,1,0,21-30,Overweight,Normal,22.436999999999998,0.0694,Train,Low,No diabetes
+0,147.0,85.0,54.0,,42.8,0.375,24,0,1,0,21-30,Obese,High,62.916,0.814,Train,High,No diabetes
+7,179.0,95.0,31.0,,34.2,0.164,60,0,1,0,51+,Obese,High,61.218,0.9448,Test,High,No diabetes
+0,140.0,65.0,26.0,130.0,42.6,0.431,24,1,0,0,21-30,Obese,High,59.64,0.6915,Train,High,Diabetes
+9,112.0,82.0,32.0,175.0,34.2,0.26,36,1,0,0,31-40,Obese,Elevated,38.304,0.4356,Train,Medium,Diabetes
+12,151.0,70.0,40.0,271.0,41.8,0.742,38,1,0,0,31-40,Obese,High,63.117999999999995,0.9499,Test,High,Diabetes
+5,109.0,62.0,41.0,129.0,35.8,0.514,25,1,0,0,21-30,Obese,Elevated,39.022,0.3821,Train,Medium,Diabetes
+6,125.0,68.0,30.0,120.0,30.0,0.464,32,0,0,0,31-40,Overweight,Elevated,37.5,0.4183,Train,Medium,No diabetes
+5,85.0,74.0,22.0,,29.0,1.224,32,1,1,0,31-40,Overweight,Normal,24.65,0.2632,Train,Low,Diabetes
+5,112.0,66.0,,,37.8,0.261,41,1,1,1,41-50,Obese,Elevated,42.33599999999999,0.5227,Train,Medium,Diabetes
+0,177.0,60.0,29.0,478.0,34.6,1.072,21,1,0,0,21-30,Obese,High,61.242,0.8798,Train,High,Diabetes
+2,158.0,90.0,,,31.6,0.805,66,1,1,1,51+,Obese,High,49.928000000000004,0.8506,Train,High,Diabetes
+7,119.0,,,,25.2,0.209,37,0,1,1,31-40,Overweight,Elevated,29.987999999999996,0.2963,Train,Low,No diabetes
+7,142.0,60.0,33.0,190.0,28.8,0.687,61,0,0,0,51+,Overweight,High,40.896,0.7223,Train,High,No diabetes
+1,100.0,66.0,15.0,56.0,23.6,0.666,26,0,0,0,21-30,Normal,Normal,23.6,0.0788,Train,Low,No diabetes
+1,87.0,78.0,27.0,32.0,34.6,0.101,22,0,0,0,21-30,Obese,Normal,30.102000000000004,0.0826,Train,Low,No diabetes
+0,101.0,76.0,,,35.7,0.198,26,0,1,1,21-30,Obese,Elevated,36.057,0.1971,Train,Low,No diabetes
+3,162.0,52.0,38.0,,37.2,0.652,24,1,1,0,21-30,Obese,High,60.264,0.8946,Train,High,Diabetes
+4,197.0,70.0,39.0,744.0,36.7,2.329,31,0,0,0,31-40,Obese,High,72.299,0.9912,Train,High,No diabetes
+0,117.0,80.0,31.0,53.0,45.2,0.089,24,0,0,0,21-30,Obese,Elevated,52.88400000000001,0.4552,Train,Medium,No diabetes
+4,142.0,86.0,,,44.0,0.645,22,1,1,1,21-30,Obese,High,62.48,0.8682,Train,High,Diabetes
+6,134.0,80.0,37.0,370.0,46.2,0.238,46,1,0,0,41-50,Obese,High,61.908,0.841,Train,High,Diabetes
+1,79.0,80.0,25.0,37.0,25.4,0.583,22,0,0,0,21-30,Overweight,Normal,20.066,0.0368,Train,Low,No diabetes
+4,122.0,68.0,,,35.0,0.394,29,0,1,1,21-30,Obese,Elevated,42.7,0.5109,Train,Medium,No diabetes
+3,74.0,68.0,28.0,45.0,29.7,0.293,23,0,0,0,21-30,Overweight,Normal,21.977999999999998,0.0468,Train,Low,No diabetes
+4,171.0,72.0,,,43.6,0.479,26,1,1,1,21-30,Obese,High,74.556,0.9493,Test,High,Diabetes
+7,181.0,84.0,21.0,192.0,35.9,0.586,51,1,0,0,51+,Obese,High,64.979,0.9502,Train,High,Diabetes
+0,179.0,90.0,27.0,,44.1,0.686,23,1,1,0,21-30,Obese,High,78.93900000000001,0.9573,Train,High,Diabetes
+9,164.0,84.0,21.0,,30.8,0.831,32,1,1,0,31-40,Obese,High,50.512,0.9143,Test,High,Diabetes
+0,104.0,76.0,,,18.4,0.582,27,0,1,1,21-30,Underweight,Elevated,19.136,0.0603,Train,Low,No diabetes
+1,91.0,64.0,24.0,,29.2,0.192,21,0,1,0,21-30,Overweight,Normal,26.572,0.0914,Train,Low,No diabetes
+4,91.0,70.0,32.0,88.0,33.1,0.446,22,0,0,0,21-30,Obese,Normal,30.121,0.1503,Train,Low,No diabetes
+3,139.0,54.0,,,25.6,0.402,22,1,1,1,21-30,Overweight,High,35.584,0.3954,Train,Medium,Diabetes
+6,119.0,50.0,22.0,176.0,27.1,1.318,33,1,0,0,31-40,Overweight,Elevated,32.249,0.4932,Test,Medium,Diabetes
+2,146.0,76.0,35.0,194.0,38.2,0.329,29,0,0,0,21-30,Obese,High,55.772000000000006,0.6791,Test,High,No diabetes
+9,184.0,85.0,15.0,,30.0,1.213,49,1,1,0,41-50,Overweight,High,55.2,0.9751,Test,High,Diabetes
+10,122.0,68.0,,,31.2,0.258,41,0,1,1,41-50,Obese,Elevated,38.064,0.5812,Train,Medium,No diabetes
+0,165.0,90.0,33.0,680.0,52.3,0.427,23,0,0,0,21-30,Obese,High,86.295,0.936,Test,High,No diabetes
+9,124.0,70.0,33.0,402.0,35.4,0.282,34,0,0,0,31-40,Obese,Elevated,43.895999999999994,0.5867,Train,Medium,No diabetes
+1,111.0,86.0,19.0,,30.1,0.143,23,0,1,0,21-30,Obese,Elevated,33.411,0.1848,Train,Low,No diabetes
+9,106.0,52.0,,,31.2,0.38,42,0,1,1,41-50,Obese,Elevated,33.071999999999996,0.4375,Train,Medium,No diabetes
+2,129.0,84.0,,,28.0,0.284,27,0,1,1,21-30,Overweight,High,36.12,0.3086,Train,Low,No diabetes
+2,90.0,80.0,14.0,55.0,24.4,0.249,24,0,0,0,21-30,Normal,Normal,21.96,0.042,Train,Low,No diabetes
+0,86.0,68.0,32.0,,35.8,0.238,25,0,1,0,21-30,Obese,Normal,30.787999999999997,0.1415,Train,Low,No diabetes
+12,92.0,62.0,7.0,258.0,27.6,0.926,44,1,0,0,41-50,Overweight,Normal,25.392000000000003,0.3333,Train,Medium,Diabetes
+1,113.0,64.0,35.0,,33.6,0.543,21,1,1,0,21-30,Obese,Elevated,37.968,0.3548,Train,Medium,Diabetes
+3,111.0,56.0,39.0,,30.1,0.557,30,0,1,0,21-30,Obese,Elevated,33.411,0.3386,Train,Medium,No diabetes
+2,114.0,68.0,22.0,,28.7,0.092,25,0,1,0,21-30,Overweight,Elevated,32.717999999999996,0.2023,Train,Low,No diabetes
+1,193.0,50.0,16.0,375.0,25.9,0.655,24,0,0,0,21-30,Overweight,High,49.986999999999995,0.8178,Test,High,No diabetes
+11,155.0,76.0,28.0,150.0,33.3,1.353,51,1,0,0,51+,Obese,High,51.615,0.9445,Train,High,Diabetes
+3,191.0,68.0,15.0,130.0,30.9,0.299,34,0,0,0,31-40,Obese,High,59.019,0.8736,Test,High,No diabetes
+3,141.0,,,,30.0,0.761,27,1,1,1,21-30,Overweight,High,42.3,0.6173,Train,Medium,Diabetes
+4,95.0,70.0,32.0,,32.1,0.612,24,0,1,0,21-30,Obese,Normal,30.495,0.256,Train,Low,No diabetes
+3,142.0,80.0,15.0,,32.4,0.2,63,0,1,0,51+,Obese,High,46.008,0.695,Train,High,No diabetes
+4,123.0,62.0,,,32.0,0.226,35,1,1,1,31-40,Obese,Elevated,39.36,0.4266,Test,Medium,Diabetes
+5,96.0,74.0,18.0,67.0,33.6,0.997,43,0,0,0,41-50,Obese,Normal,32.256,0.3554,Train,Medium,No diabetes
+0,138.0,,,,36.3,0.933,25,1,1,1,21-30,Obese,High,50.093999999999994,0.6964,Train,High,Diabetes
+2,128.0,64.0,42.0,,40.0,1.101,24,0,1,0,21-30,Obese,High,51.2,0.7968,Train,High,No diabetes
+0,102.0,52.0,,,25.1,0.078,21,0,1,1,21-30,Overweight,Elevated,25.602000000000004,0.0686,Test,Low,No diabetes
+2,146.0,,,,27.5,0.24,28,1,1,1,21-30,Overweight,High,40.15,0.4571,Train,Medium,Diabetes
+10,101.0,86.0,37.0,,45.6,1.136,38,1,1,0,31-40,Obese,Elevated,46.056000000000004,0.8712,Train,High,Diabetes
+2,108.0,62.0,32.0,56.0,25.2,0.128,21,0,0,0,21-30,Overweight,Elevated,27.215999999999998,0.0834,Train,Low,No diabetes
+3,122.0,78.0,,,23.0,0.254,40,0,1,1,31-40,Normal,Elevated,28.06,0.2067,Train,Low,No diabetes
+1,71.0,78.0,50.0,45.0,33.2,0.422,21,0,0,0,21-30,Obese,Normal,23.572000000000003,0.0534,Test,Low,No diabetes
+13,106.0,70.0,,,34.2,0.251,52,0,1,1,51+,Obese,Elevated,36.252,0.6148,Train,Medium,No diabetes
+2,100.0,70.0,52.0,57.0,40.5,0.677,25,0,0,0,21-30,Obese,Normal,40.5,0.3754,Train,Medium,No diabetes
+7,106.0,60.0,24.0,,26.5,0.296,29,1,1,0,21-30,Overweight,Elevated,28.09,0.2476,Test,Low,Diabetes
+0,104.0,64.0,23.0,116.0,27.8,0.454,23,0,0,0,21-30,Overweight,Elevated,28.912000000000003,0.1006,Train,Low,No diabetes
+5,114.0,74.0,,,24.9,0.744,57,0,1,1,51+,Normal,Elevated,28.386,0.367,Train,Medium,No diabetes
+2,108.0,62.0,10.0,278.0,25.3,0.881,22,0,0,0,21-30,Overweight,Elevated,27.324,0.152,Test,Low,No diabetes
+0,146.0,70.0,,,37.9,0.334,28,1,1,1,21-30,Obese,High,55.333999999999996,0.6894,Train,High,Diabetes
+10,129.0,76.0,28.0,122.0,35.9,0.28,39,0,0,0,31-40,Obese,High,46.31099999999999,0.6867,Train,High,No diabetes
+7,133.0,88.0,15.0,155.0,32.4,0.262,37,0,0,0,31-40,Obese,High,43.092,0.5373,Train,Medium,No diabetes
+7,161.0,86.0,,,30.4,0.165,47,1,1,1,41-50,Obese,High,48.943999999999996,0.8064,Train,High,Diabetes
+2,108.0,80.0,,,27.0,0.259,52,1,1,1,51+,Overweight,Elevated,29.16,0.1927,Train,Low,Diabetes
+7,136.0,74.0,26.0,135.0,26.0,0.647,51,0,0,0,51+,Overweight,High,35.36,0.551,Train,Medium,No diabetes
+5,155.0,84.0,44.0,545.0,38.7,0.619,34,0,0,0,31-40,Obese,High,59.985,0.8561,Train,High,No diabetes
+1,119.0,86.0,39.0,220.0,45.6,0.808,29,1,0,0,21-30,Obese,Elevated,54.264,0.6849,Train,High,Diabetes
+4,96.0,56.0,17.0,49.0,20.8,0.34,26,0,0,0,21-30,Normal,Normal,19.968000000000004,0.0537,Train,Low,No diabetes
+5,108.0,72.0,43.0,75.0,36.1,0.263,33,0,0,0,31-40,Obese,Elevated,38.988,0.3462,Train,Medium,No diabetes
+0,78.0,88.0,29.0,40.0,36.9,0.434,21,0,0,0,21-30,Obese,Normal,28.781999999999996,0.0868,Train,Low,No diabetes
+0,107.0,62.0,30.0,74.0,36.6,0.757,25,1,0,0,21-30,Obese,Elevated,39.162000000000006,0.3099,Train,Low,Diabetes
+2,128.0,78.0,37.0,182.0,43.3,1.224,31,1,0,0,31-40,Obese,High,55.424,0.8088,Train,High,Diabetes
+1,128.0,48.0,45.0,194.0,40.5,0.613,24,1,0,0,21-30,Obese,High,51.84,0.6122,Train,Medium,Diabetes
+0,161.0,50.0,,,21.9,0.254,65,0,1,1,51+,Normal,High,35.25899999999999,0.5496,Train,Medium,No diabetes
+6,151.0,62.0,31.0,120.0,35.5,0.692,28,0,0,0,21-30,Obese,High,53.605,0.8131,Train,High,No diabetes
+2,146.0,70.0,38.0,360.0,28.0,0.337,29,1,0,0,21-30,Overweight,High,40.88,0.4226,Train,Medium,Diabetes
+0,126.0,84.0,29.0,215.0,30.7,0.52,24,0,0,0,21-30,Obese,High,38.681999999999995,0.2732,Train,Low,No diabetes
+14,100.0,78.0,25.0,184.0,36.6,0.412,46,1,0,0,41-50,Obese,Normal,36.6,0.5836,Test,Medium,Diabetes
+8,112.0,72.0,,,23.6,0.84,58,0,1,1,51+,Normal,Elevated,26.432000000000002,0.4188,Train,Medium,No diabetes
+0,167.0,,,,32.3,0.839,30,1,1,1,21-30,Obese,High,53.940999999999995,0.8249,Test,High,Diabetes
+2,144.0,58.0,33.0,135.0,31.6,0.422,25,1,0,0,21-30,Obese,High,45.504000000000005,0.5153,Train,Medium,Diabetes
+5,77.0,82.0,41.0,42.0,35.8,0.156,35,0,0,0,31-40,Obese,Normal,27.566,0.1185,Train,Low,No diabetes
+5,115.0,98.0,,,52.9,0.209,28,1,1,1,21-30,Obese,Elevated,60.835,0.8177,Train,High,Diabetes
+3,150.0,76.0,,,21.0,0.207,37,0,1,1,31-40,Normal,High,31.5,0.3764,Test,Medium,No diabetes
+2,120.0,76.0,37.0,105.0,39.7,0.215,29,0,0,0,21-30,Obese,Elevated,47.64,0.4442,Test,Medium,No diabetes
+10,161.0,68.0,23.0,132.0,25.5,0.326,47,1,0,0,41-50,Overweight,High,41.055,0.7576,Train,High,Diabetes
+0,137.0,68.0,14.0,148.0,24.8,0.143,21,0,0,0,21-30,Normal,High,33.976,0.1782,Test,Low,No diabetes
+0,128.0,68.0,19.0,180.0,30.5,1.391,25,1,0,0,21-30,Obese,High,39.04,0.4873,Train,Medium,Diabetes
+2,124.0,68.0,28.0,205.0,32.9,0.875,30,1,0,0,21-30,Obese,Elevated,40.796,0.4627,Test,Medium,Diabetes
+6,80.0,66.0,30.0,,26.2,0.313,41,0,1,0,41-50,Overweight,Normal,20.96,0.1065,Test,Low,No diabetes
+0,106.0,70.0,37.0,148.0,39.4,0.605,22,0,0,0,21-30,Obese,Elevated,41.763999999999996,0.3217,Test,Low,No diabetes
+2,155.0,74.0,17.0,96.0,26.6,0.433,27,1,0,0,21-30,Overweight,High,41.23,0.4882,Train,Medium,Diabetes
+3,113.0,50.0,10.0,85.0,29.5,0.626,25,0,0,0,21-30,Overweight,Elevated,33.335,0.2476,Train,Low,No diabetes
+7,109.0,80.0,31.0,,35.9,1.127,43,1,1,0,41-50,Obese,Elevated,39.131,0.719,Train,High,Diabetes
+2,112.0,68.0,22.0,94.0,34.1,0.315,26,0,0,0,21-30,Obese,Elevated,38.192,0.2528,Train,Low,No diabetes
+3,99.0,80.0,11.0,64.0,19.3,0.284,30,0,0,0,21-30,Normal,Normal,19.107,0.0435,Train,Low,No diabetes
+3,182.0,74.0,,,30.5,0.345,29,1,1,1,21-30,Obese,High,55.51,0.8586,Train,High,Diabetes
+3,115.0,66.0,39.0,140.0,38.1,0.15,28,0,0,0,21-30,Obese,Elevated,43.815,0.3697,Train,Medium,No diabetes
+6,194.0,78.0,,,23.5,0.129,59,1,1,1,51+,Normal,High,45.59,0.8886,Train,High,Diabetes
+4,129.0,60.0,12.0,231.0,27.5,0.527,31,0,0,0,31-40,Overweight,High,35.475,0.349,Train,Medium,No diabetes
+3,112.0,74.0,30.0,,31.6,0.197,25,1,1,0,21-30,Obese,Elevated,35.392,0.2809,Train,Low,Diabetes
+0,124.0,70.0,20.0,,27.4,0.254,36,1,1,0,31-40,Overweight,Elevated,33.976,0.2628,Train,Low,Diabetes
+13,152.0,90.0,33.0,29.0,26.8,0.731,43,1,0,0,41-50,Overweight,High,40.736,0.823,Train,High,Diabetes
+2,112.0,75.0,32.0,,35.7,0.148,21,0,1,0,21-30,Obese,Elevated,39.98400000000001,0.3287,Train,Low,No diabetes
+1,157.0,72.0,21.0,168.0,25.6,0.123,24,0,0,0,21-30,Overweight,High,40.192,0.3751,Train,Medium,No diabetes
+1,122.0,64.0,32.0,156.0,35.1,0.692,30,1,0,0,21-30,Obese,Elevated,42.821999999999996,0.4362,Train,Medium,Diabetes
+10,179.0,70.0,,,35.1,0.2,37,0,1,1,31-40,Obese,High,62.82900000000001,0.9481,Train,High,No diabetes
+2,102.0,86.0,36.0,120.0,45.5,0.127,23,1,0,0,21-30,Obese,Elevated,46.41,0.3731,Train,Medium,Diabetes
+6,105.0,70.0,32.0,68.0,30.8,0.122,37,0,0,0,31-40,Obese,Elevated,32.34,0.2141,Train,Low,No diabetes
+8,118.0,72.0,19.0,,23.1,1.476,46,0,1,0,41-50,Normal,Elevated,27.258000000000003,0.6049,Test,Medium,No diabetes
+2,87.0,58.0,16.0,52.0,32.7,0.166,25,0,0,0,21-30,Obese,Normal,28.449,0.0858,Train,Low,No diabetes
+1,180.0,,,,43.3,0.282,41,1,1,1,41-50,Obese,High,77.94,0.9501,Test,High,Diabetes
+12,106.0,80.0,,,23.6,0.137,44,0,1,1,41-50,Normal,Elevated,25.016000000000005,0.2671,Train,Low,No diabetes
+1,95.0,60.0,18.0,58.0,23.9,0.26,22,0,0,0,21-30,Normal,Normal,22.705,0.0454,Train,Low,No diabetes
+0,165.0,76.0,43.0,255.0,47.9,0.259,26,0,0,0,21-30,Obese,High,79.035,0.9005,Test,High,No diabetes
+0,117.0,,,,33.8,0.932,44,0,1,1,41-50,Obese,Elevated,39.54599999999999,0.4955,Train,Medium,No diabetes
+5,115.0,76.0,,,31.2,0.343,44,1,1,1,41-50,Obese,Elevated,35.88,0.4019,Train,Medium,Diabetes
+9,152.0,78.0,34.0,171.0,34.2,0.893,33,1,0,0,31-40,Obese,High,51.98400000000001,0.8715,Train,High,Diabetes
+7,178.0,84.0,,,39.9,0.331,41,1,1,1,41-50,Obese,High,71.02199999999999,0.9601,Train,High,Diabetes
+1,130.0,70.0,13.0,105.0,25.9,0.472,22,0,0,0,21-30,Overweight,High,33.67,0.2204,Train,Low,No diabetes
+1,95.0,74.0,21.0,73.0,25.9,0.673,36,0,0,0,31-40,Overweight,Normal,24.605,0.0921,Train,Low,No diabetes
+1,,68.0,35.0,,32.0,0.389,22,0,1,0,21-30,Obese,,,0.3206,Train,Low,No diabetes
+5,122.0,86.0,,,34.7,0.29,33,0,1,1,31-40,Obese,Elevated,42.334,0.5071,Train,Medium,No diabetes
+8,95.0,72.0,,,36.8,0.485,57,0,1,1,51+,Obese,Normal,34.959999999999994,0.511,Train,Medium,No diabetes
+8,126.0,88.0,36.0,108.0,38.5,0.349,49,0,0,0,41-50,Obese,High,48.51,0.7117,Test,High,No diabetes
+1,139.0,46.0,19.0,83.0,28.7,0.654,22,0,0,0,21-30,Overweight,High,39.893,0.4114,Train,Medium,No diabetes
+3,116.0,,,,23.5,0.187,23,0,1,1,21-30,Normal,Elevated,27.26,0.1405,Test,Low,No diabetes
+3,99.0,62.0,19.0,74.0,21.8,0.279,26,0,0,0,21-30,Normal,Normal,21.582000000000004,0.056,Train,Low,No diabetes
+5,,80.0,32.0,,41.0,0.346,37,1,1,0,31-40,Obese,,,0.6884,Train,High,Diabetes
+4,92.0,80.0,,,42.2,0.237,29,0,1,1,21-30,Obese,Normal,38.824,0.3614,Train,Medium,No diabetes
+4,137.0,84.0,,,31.2,0.252,30,0,1,1,21-30,Obese,High,42.744,0.5199,Test,Medium,No diabetes
+3,61.0,82.0,28.0,,34.4,0.243,46,0,1,0,41-50,Obese,Normal,20.984,0.0846,Train,Low,No diabetes
+1,90.0,62.0,12.0,43.0,27.2,0.58,24,0,0,0,21-30,Overweight,Normal,24.48,0.0705,Train,Low,No diabetes
+3,90.0,78.0,,,42.7,0.559,21,0,1,1,21-30,Obese,Normal,38.43000000000001,0.377,Train,Medium,No diabetes
+9,165.0,88.0,,,30.4,0.302,49,1,1,1,41-50,Obese,High,50.16,0.8761,Test,High,Diabetes
+1,125.0,50.0,40.0,167.0,33.3,0.962,28,1,0,0,21-30,Obese,Elevated,41.625,0.4875,Train,Medium,Diabetes
+13,129.0,,30.0,,39.9,0.569,44,1,1,0,41-50,Obese,High,51.471,0.9105,Train,High,Diabetes
+12,88.0,74.0,40.0,54.0,35.3,0.378,48,0,0,0,41-50,Obese,Normal,31.063999999999997,0.3881,Train,Medium,No diabetes
+1,196.0,76.0,36.0,249.0,36.5,0.875,29,1,0,0,21-30,Obese,High,71.54,0.9513,Train,High,Diabetes
+5,189.0,64.0,33.0,325.0,31.2,0.583,29,1,0,0,21-30,Obese,High,58.968,0.9105,Train,High,Diabetes
+5,158.0,70.0,,,29.8,0.207,63,0,1,1,51+,Overweight,High,47.084,0.7899,Train,High,No diabetes
+5,103.0,108.0,37.0,,39.2,0.305,65,0,1,0,51+,Obese,Elevated,40.376000000000005,0.5712,Train,Medium,No diabetes
+4,146.0,78.0,,,38.5,0.52,67,1,1,1,51+,Obese,High,56.21,0.8783,Train,High,Diabetes
+4,147.0,74.0,25.0,293.0,34.9,0.385,30,0,0,0,21-30,Obese,High,51.303000000000004,0.6695,Train,High,No diabetes
+5,99.0,54.0,28.0,83.0,34.0,0.499,30,0,0,0,21-30,Obese,Normal,33.66,0.2665,Train,Low,No diabetes
+6,124.0,72.0,,,27.6,0.368,29,1,1,1,21-30,Overweight,Elevated,34.224000000000004,0.3831,Test,Medium,Diabetes
+0,101.0,64.0,17.0,,21.0,0.252,21,0,1,0,21-30,Normal,Elevated,21.21,0.0557,Train,Low,No diabetes
+3,81.0,86.0,16.0,66.0,27.5,0.306,22,0,0,0,21-30,Overweight,Normal,22.275,0.0457,Train,Low,No diabetes
+1,133.0,102.0,28.0,140.0,32.8,0.234,45,1,0,0,41-50,Obese,High,43.623999999999995,0.4024,Train,Medium,Diabetes
+3,173.0,82.0,48.0,465.0,38.4,2.137,25,1,0,0,21-30,Obese,High,66.432,0.9731,Train,High,Diabetes
+0,118.0,64.0,23.0,89.0,,1.731,21,0,0,0,21-30,,Elevated,,0.5112,Train,Medium,No diabetes
+0,84.0,64.0,22.0,66.0,35.8,0.545,21,0,0,0,21-30,Obese,Normal,30.072,0.1114,Train,Low,No diabetes
+2,105.0,58.0,40.0,94.0,34.9,0.225,25,0,0,0,21-30,Obese,Elevated,36.645,0.2103,Train,Low,No diabetes
+2,122.0,52.0,43.0,158.0,36.2,0.816,28,0,0,0,21-30,Obese,Elevated,44.16400000000001,0.5269,Train,Medium,No diabetes
+12,140.0,82.0,43.0,325.0,39.2,0.528,58,1,0,0,51+,Obese,High,54.88,0.9059,Train,High,Diabetes
+0,98.0,82.0,15.0,84.0,25.2,0.299,22,0,0,0,21-30,Overweight,Normal,24.695999999999998,0.0509,Train,Low,No diabetes
+1,87.0,60.0,37.0,75.0,37.2,0.509,22,0,0,0,21-30,Obese,Normal,32.364000000000004,0.1563,Train,Low,No diabetes
+4,156.0,75.0,,,48.3,0.238,32,1,1,1,31-40,Obese,High,75.348,0.9353,Train,High,Diabetes
+0,93.0,100.0,39.0,72.0,43.4,1.021,35,0,0,0,31-40,Obese,Normal,40.361999999999995,0.4164,Train,Medium,No diabetes
+1,107.0,72.0,30.0,82.0,30.8,0.821,24,0,0,0,21-30,Obese,Elevated,32.955999999999996,0.2161,Test,Low,No diabetes
+0,105.0,68.0,22.0,,20.0,0.236,22,0,1,0,21-30,Normal,Elevated,21.0,0.0584,Train,Low,No diabetes
+1,109.0,60.0,8.0,182.0,25.4,0.947,21,0,0,0,21-30,Overweight,Elevated,27.686,0.1525,Train,Low,No diabetes
+1,90.0,62.0,18.0,59.0,25.1,1.268,25,0,0,0,21-30,Overweight,Normal,22.59,0.1061,Train,Low,No diabetes
+1,125.0,70.0,24.0,110.0,24.3,0.221,25,0,0,0,21-30,Normal,Elevated,30.375,0.1402,Train,Low,No diabetes
+1,119.0,54.0,13.0,50.0,22.3,0.205,24,0,0,0,21-30,Normal,Elevated,26.537000000000003,0.0942,Train,Low,No diabetes
+5,116.0,74.0,29.0,,32.3,0.66,35,1,1,0,31-40,Obese,Elevated,37.467999999999996,0.5208,Train,Medium,Diabetes
+8,105.0,100.0,36.0,,43.3,0.239,45,1,1,0,41-50,Obese,Elevated,45.465,0.6934,Test,High,Diabetes
+5,144.0,82.0,26.0,285.0,32.0,0.452,58,1,0,0,51+,Obese,High,46.08,0.6926,Train,High,Diabetes
+3,100.0,68.0,23.0,81.0,31.6,0.949,28,0,0,0,21-30,Obese,Normal,31.6,0.2514,Test,Low,No diabetes
+1,100.0,66.0,29.0,196.0,32.0,0.444,42,0,0,0,41-50,Obese,Normal,32.0,0.1746,Train,Low,No diabetes
+5,166.0,76.0,,,45.7,0.34,27,1,1,1,21-30,Obese,High,75.86200000000001,0.9494,Train,High,Diabetes
+1,131.0,64.0,14.0,415.0,23.7,0.389,21,0,0,0,21-30,Normal,High,31.046999999999997,0.1731,Test,Low,No diabetes
+4,116.0,72.0,12.0,87.0,22.1,0.463,37,0,0,0,31-40,Normal,Elevated,25.636000000000003,0.1527,Train,Low,No diabetes
+4,158.0,78.0,,,32.9,0.803,31,1,1,1,31-40,Obese,High,51.982,0.839,Train,High,Diabetes
+2,127.0,58.0,24.0,275.0,27.7,1.6,25,0,0,0,21-30,Overweight,High,35.179,0.5131,Train,Medium,No diabetes
+3,96.0,56.0,34.0,115.0,24.7,0.944,39,0,0,0,31-40,Normal,Normal,23.712,0.1421,Train,Low,No diabetes
+0,131.0,66.0,40.0,,34.3,0.196,22,1,1,0,21-30,Obese,High,44.93299999999999,0.4441,Train,Medium,Diabetes
+3,82.0,70.0,,,21.1,0.389,25,0,1,1,21-30,Normal,Normal,17.302,0.0386,Train,Low,No diabetes
+3,193.0,70.0,31.0,,34.9,0.241,25,1,1,0,21-30,Obese,High,67.357,0.9372,Test,High,Diabetes
+4,95.0,64.0,,,32.0,0.161,31,1,1,1,31-40,Obese,Normal,30.4,0.1767,Train,Low,Diabetes
+6,137.0,61.0,,,24.2,0.151,55,0,1,1,51+,Normal,High,33.154,0.4659,Train,Medium,No diabetes
+5,136.0,84.0,41.0,88.0,35.0,0.286,35,1,0,0,31-40,Obese,High,47.6,0.5938,Test,Medium,Diabetes
+9,72.0,78.0,25.0,,31.6,0.28,38,0,1,0,31-40,Obese,Normal,22.752000000000002,0.1604,Train,Low,No diabetes
+5,168.0,64.0,,,32.9,0.135,41,1,1,1,41-50,Obese,High,55.272,0.8456,Train,High,Diabetes
+2,123.0,48.0,32.0,165.0,42.1,0.52,26,0,0,0,21-30,Obese,Elevated,51.783,0.6124,Train,Medium,No diabetes
+4,115.0,72.0,,,28.9,0.376,46,1,1,1,41-50,Overweight,Elevated,33.235,0.336,Train,Medium,Diabetes
+0,101.0,62.0,,,21.9,0.336,25,0,1,1,21-30,Normal,Elevated,22.118999999999996,0.0619,Test,Low,No diabetes
+8,197.0,74.0,,,25.9,1.191,39,1,1,1,31-40,Overweight,High,51.022999999999996,0.968,Test,High,Diabetes
+1,172.0,68.0,49.0,579.0,42.4,0.702,28,1,0,0,21-30,Obese,High,72.928,0.921,Train,High,Diabetes
+6,102.0,90.0,39.0,,35.7,0.674,28,0,1,0,21-30,Obese,Elevated,36.414,0.4711,Test,Medium,No diabetes
+1,112.0,72.0,30.0,176.0,34.4,0.528,25,0,0,0,21-30,Obese,Elevated,38.528,0.2729,Train,Low,No diabetes
+1,143.0,84.0,23.0,310.0,42.4,1.076,22,0,0,0,21-30,Obese,High,60.632,0.8209,Train,High,No diabetes
+1,143.0,74.0,22.0,61.0,26.2,0.256,21,0,0,0,21-30,Overweight,High,37.466,0.2854,Train,Low,No diabetes
+0,138.0,60.0,35.0,167.0,34.6,0.534,21,1,0,0,21-30,Obese,High,47.748000000000005,0.4913,Train,Medium,Diabetes
+3,173.0,84.0,33.0,474.0,35.7,0.258,22,1,0,0,21-30,Obese,High,61.761,0.8113,Test,High,Diabetes
+1,97.0,68.0,21.0,,27.2,1.095,22,0,1,0,21-30,Overweight,Normal,26.384,0.1952,Train,Low,No diabetes
+4,144.0,82.0,32.0,,38.5,0.554,37,1,1,0,31-40,Obese,High,55.44,0.84,Test,High,Diabetes
+1,83.0,68.0,,,18.2,0.624,27,0,1,1,21-30,Underweight,Normal,15.106,0.0308,Test,Low,No diabetes
+3,129.0,64.0,29.0,115.0,26.4,0.219,28,1,0,0,21-30,Overweight,High,34.056,0.2402,Test,Low,Diabetes
+1,119.0,88.0,41.0,170.0,45.3,0.507,26,0,0,0,21-30,Obese,Elevated,53.907,0.6041,Train,Medium,No diabetes
+2,94.0,68.0,18.0,76.0,26.0,0.561,21,0,0,0,21-30,Overweight,Normal,24.44,0.0754,Test,Low,No diabetes
+0,102.0,64.0,46.0,78.0,40.6,0.496,21,0,0,0,21-30,Obese,Elevated,41.412,0.298,Train,Low,No diabetes
+2,115.0,64.0,22.0,,30.8,0.421,21,0,1,0,21-30,Obese,Elevated,35.42,0.3013,Train,Low,No diabetes
+8,151.0,78.0,32.0,210.0,42.9,0.516,36,1,0,0,31-40,Obese,High,64.779,0.9133,Test,High,Diabetes
+4,184.0,78.0,39.0,277.0,37.0,0.264,31,1,0,0,31-40,Obese,High,68.08,0.9102,Test,High,Diabetes
+0,94.0,,,,,0.256,25,0,1,1,21-30,,Normal,,0.1187,Train,Low,No diabetes
+1,181.0,64.0,30.0,180.0,34.1,0.328,38,1,0,0,31-40,Obese,High,61.721000000000004,0.8529,Train,High,Diabetes
+0,135.0,94.0,46.0,145.0,40.6,0.284,26,0,0,0,21-30,Obese,High,54.81,0.559,Test,Medium,No diabetes
+1,95.0,82.0,25.0,180.0,35.0,0.233,43,1,0,0,41-50,Obese,Normal,33.25,0.1588,Train,Low,Diabetes
+2,99.0,,,,22.2,0.108,23,0,1,1,21-30,Normal,Normal,21.977999999999998,0.0563,Test,Low,No diabetes
+3,89.0,74.0,16.0,85.0,30.4,0.551,38,0,0,0,31-40,Obese,Normal,27.055999999999997,0.1268,Train,Low,No diabetes
+1,80.0,74.0,11.0,60.0,30.0,0.527,22,0,0,0,21-30,Overweight,Normal,24.0,0.0576,Train,Low,No diabetes
+2,139.0,75.0,,,25.6,0.167,29,0,1,1,21-30,Overweight,High,35.584,0.328,Train,Low,No diabetes
+1,90.0,68.0,8.0,,24.5,1.138,36,0,1,0,31-40,Normal,Normal,22.05,0.1447,Train,Low,No diabetes
+0,141.0,,,,42.4,0.205,29,1,1,1,21-30,Obese,High,59.784,0.7226,Train,High,Diabetes
+12,140.0,85.0,33.0,,37.4,0.244,41,0,1,0,41-50,Obese,High,52.36,0.8816,Test,High,No diabetes
+5,147.0,75.0,,,29.9,0.434,28,0,1,1,21-30,Overweight,High,43.953,0.6507,Test,Medium,No diabetes
+1,97.0,70.0,15.0,,18.2,0.147,21,0,1,0,21-30,Underweight,Normal,17.654,0.0356,Train,Low,No diabetes
+6,107.0,88.0,,,36.8,0.727,31,0,1,1,31-40,Obese,Elevated,39.376,0.5352,Train,Medium,No diabetes
+0,189.0,104.0,25.0,,34.3,0.435,41,1,1,0,41-50,Obese,High,64.827,0.9209,Test,High,Diabetes
+2,83.0,66.0,23.0,50.0,32.2,0.497,22,0,0,0,21-30,Obese,Normal,26.726000000000003,0.0897,Test,Low,No diabetes
+4,117.0,64.0,27.0,120.0,33.2,0.23,24,0,0,0,21-30,Obese,Elevated,38.84400000000001,0.2988,Train,Low,No diabetes
+8,108.0,70.0,,,30.5,0.955,33,1,1,1,31-40,Obese,Elevated,32.94,0.5051,Train,Medium,Diabetes
+4,117.0,62.0,12.0,,29.7,0.38,30,1,1,0,21-30,Overweight,Elevated,34.749,0.3573,Train,Medium,Diabetes
+0,180.0,78.0,63.0,14.0,59.4,2.42,25,1,0,0,21-30,Obese,High,106.92,0.9977,Test,High,Diabetes
+1,100.0,72.0,12.0,70.0,25.3,0.658,28,0,0,0,21-30,Overweight,Normal,25.3,0.0927,Train,Low,No diabetes
+0,95.0,80.0,45.0,92.0,36.5,0.33,26,0,0,0,21-30,Obese,Normal,34.675,0.1534,Test,Low,No diabetes
+0,104.0,64.0,37.0,64.0,33.6,0.51,22,1,0,0,21-30,Obese,Elevated,34.944,0.1814,Train,Low,Diabetes
+0,120.0,74.0,18.0,63.0,30.5,0.285,26,0,0,0,21-30,Obese,Elevated,36.6,0.1964,Train,Low,No diabetes
+1,82.0,64.0,13.0,95.0,21.2,0.415,23,0,0,0,21-30,Normal,Normal,17.384,0.0236,Train,Low,No diabetes
+2,134.0,70.0,,,28.9,0.542,23,1,1,1,21-30,Overweight,High,38.726,0.4296,Train,Medium,Diabetes
+0,91.0,68.0,32.0,210.0,39.9,0.381,25,0,0,0,21-30,Obese,Normal,36.309,0.1867,Train,Low,No diabetes
+2,119.0,,,,19.6,0.832,72,0,1,1,51+,Normal,Elevated,23.324,0.2809,Train,Low,No diabetes
+2,100.0,54.0,28.0,105.0,37.8,0.498,24,0,0,0,21-30,Obese,Normal,37.8,0.2732,Train,Low,No diabetes
+14,175.0,62.0,30.0,,33.6,0.212,38,1,1,0,31-40,Obese,High,58.8,0.9613,Train,High,Diabetes
+1,135.0,54.0,,,26.7,0.687,62,0,1,1,51+,Overweight,High,36.045,0.5305,Train,Medium,No diabetes
+5,86.0,68.0,28.0,71.0,30.2,0.364,24,0,0,0,21-30,Obese,Normal,25.971999999999998,0.1013,Train,Low,No diabetes
+10,148.0,84.0,48.0,237.0,37.6,1.001,51,1,0,0,51+,Obese,High,55.648,0.9285,Train,High,Diabetes
+9,134.0,74.0,33.0,60.0,25.9,0.46,81,0,0,0,51+,Overweight,High,34.705999999999996,0.6407,Train,Medium,No diabetes
+9,120.0,72.0,22.0,56.0,20.8,0.733,48,0,0,0,41-50,Normal,Elevated,24.96,0.3267,Train,Low,No diabetes
+1,71.0,62.0,,,21.8,0.416,26,0,1,1,21-30,Normal,Normal,15.478,0.0232,Train,Low,No diabetes
+8,74.0,70.0,40.0,49.0,35.3,0.705,39,0,0,0,31-40,Obese,Normal,26.122,0.2225,Train,Low,No diabetes
+5,88.0,78.0,30.0,,27.6,0.258,37,0,1,0,31-40,Overweight,Normal,24.288,0.1298,Train,Low,No diabetes
+10,115.0,98.0,,,24.0,1.022,34,0,1,1,31-40,Normal,Elevated,27.6,0.4581,Train,Medium,No diabetes
+0,124.0,56.0,13.0,105.0,21.8,0.452,21,0,0,0,21-30,Normal,Elevated,27.032000000000004,0.1149,Train,Low,No diabetes
+0,74.0,52.0,10.0,36.0,27.8,0.269,22,0,0,0,21-30,Overweight,Normal,20.572000000000003,0.0275,Train,Low,No diabetes
+0,97.0,64.0,36.0,100.0,36.8,0.6,25,0,0,0,21-30,Obese,Normal,35.696,0.2098,Train,Low,No diabetes
+8,120.0,,,,30.0,0.183,38,1,1,1,31-40,Overweight,Elevated,36.0,0.4454,Train,Medium,Diabetes
+6,154.0,78.0,41.0,140.0,46.1,0.571,27,0,0,0,21-30,Obese,High,70.994,0.9272,Test,High,No diabetes
+1,144.0,82.0,40.0,,41.3,0.607,28,0,1,0,21-30,Obese,High,59.472,0.8274,Train,High,No diabetes
+0,137.0,70.0,38.0,,33.2,0.17,22,0,1,0,21-30,Obese,High,45.48400000000001,0.4654,Test,Medium,No diabetes
+0,119.0,66.0,27.0,,38.8,0.259,22,0,1,0,21-30,Obese,Elevated,46.172,0.4529,Train,Medium,No diabetes
+7,136.0,90.0,,,29.9,0.21,50,0,1,1,41-50,Overweight,High,40.663999999999994,0.6091,Train,Medium,No diabetes
+4,114.0,64.0,,,28.9,0.126,24,0,1,1,21-30,Overweight,Elevated,32.946,0.2256,Train,Low,No diabetes
+0,137.0,84.0,27.0,,27.3,0.231,59,0,1,0,51+,Overweight,High,37.400999999999996,0.4361,Train,Medium,No diabetes
+2,105.0,80.0,45.0,191.0,33.7,0.711,29,1,0,0,21-30,Obese,Elevated,35.385000000000005,0.2693,Train,Low,Diabetes
+7,114.0,76.0,17.0,110.0,23.8,0.466,31,0,0,0,31-40,Normal,Elevated,27.132,0.2024,Train,Low,No diabetes
+8,126.0,74.0,38.0,75.0,25.9,0.162,39,0,0,0,31-40,Overweight,High,32.63399999999999,0.3329,Train,Medium,No diabetes
+4,132.0,86.0,31.0,,28.0,0.419,63,0,1,0,51+,Overweight,High,36.96,0.5704,Train,Medium,No diabetes
+3,158.0,70.0,30.0,328.0,35.5,0.344,35,1,0,0,31-40,Obese,High,56.09,0.7583,Test,High,Diabetes
+0,123.0,88.0,37.0,,35.2,0.197,29,0,1,0,21-30,Obese,Elevated,43.29600000000001,0.3972,Test,Medium,No diabetes
+4,85.0,58.0,22.0,49.0,27.8,0.306,28,0,0,0,21-30,Overweight,Normal,23.63,0.0711,Train,Low,No diabetes
+0,84.0,82.0,31.0,125.0,38.2,0.233,23,0,0,0,21-30,Obese,Normal,32.088,0.1064,Train,Low,No diabetes
+0,145.0,,,,44.2,0.63,31,1,1,1,31-40,Obese,High,64.09,0.85,Test,High,Diabetes
+0,135.0,68.0,42.0,250.0,42.3,0.365,24,1,0,0,21-30,Obese,High,57.105,0.6266,Train,Medium,Diabetes
+1,139.0,62.0,41.0,480.0,40.7,0.536,21,0,0,0,21-30,Obese,High,56.573,0.6743,Test,High,No diabetes
+0,173.0,78.0,32.0,265.0,46.5,1.159,58,0,0,0,51+,Obese,High,80.445,0.9743,Train,High,No diabetes
+4,99.0,72.0,17.0,,25.6,0.294,28,0,1,0,21-30,Overweight,Normal,25.344,0.1331,Test,Low,No diabetes
+8,194.0,80.0,,,26.1,0.551,67,0,1,1,51+,Overweight,High,50.63400000000001,0.9554,Test,High,No diabetes
+2,83.0,65.0,28.0,66.0,36.8,0.629,24,0,0,0,21-30,Obese,Normal,30.543999999999997,0.159,Train,Low,No diabetes
+2,89.0,90.0,30.0,,33.5,0.292,42,0,1,0,41-50,Obese,Normal,29.815,0.1837,Train,Low,No diabetes
+4,99.0,68.0,38.0,,32.8,0.145,33,0,1,0,31-40,Obese,Normal,32.472,0.2427,Train,Low,No diabetes
+4,125.0,70.0,18.0,122.0,28.9,1.144,45,1,0,0,41-50,Overweight,Elevated,36.125,0.5327,Train,Medium,Diabetes
+3,80.0,,,,,0.174,22,0,1,1,21-30,,Normal,,0.0854,Test,Low,No diabetes
+6,166.0,74.0,,,26.6,0.304,66,0,1,1,51+,Overweight,High,44.156000000000006,0.8237,Train,High,No diabetes
+5,110.0,68.0,,,26.0,0.292,30,0,1,1,21-30,Overweight,Elevated,28.6,0.2033,Test,Low,No diabetes
+2,81.0,72.0,15.0,76.0,30.1,0.547,25,0,0,0,21-30,Obese,Normal,24.381,0.0714,Train,Low,No diabetes
+7,195.0,70.0,33.0,145.0,25.1,0.163,55,1,0,0,51+,Overweight,High,48.945,0.8912,Train,High,Diabetes
+6,154.0,74.0,32.0,193.0,29.3,0.839,39,0,0,0,31-40,Overweight,High,45.122,0.7666,Train,High,No diabetes
+2,117.0,90.0,19.0,71.0,25.2,0.313,21,0,0,0,21-30,Overweight,Elevated,29.484,0.1239,Train,Low,No diabetes
+3,84.0,72.0,32.0,,37.2,0.267,28,0,1,0,21-30,Obese,Normal,31.248,0.206,Test,Low,No diabetes
+6,,68.0,41.0,,39.0,0.727,41,1,1,0,41-50,Obese,,,0.7582,Train,High,Diabetes
+7,94.0,64.0,25.0,79.0,33.3,0.738,41,0,0,0,41-50,Obese,Normal,31.302,0.3261,Train,Low,No diabetes
+3,96.0,78.0,39.0,,37.3,0.238,40,0,1,0,31-40,Obese,Normal,35.808,0.3252,Train,Low,No diabetes
+10,75.0,82.0,,,33.3,0.263,38,0,1,1,31-40,Obese,Normal,24.975,0.197,Train,Low,No diabetes
+0,180.0,90.0,26.0,90.0,36.5,0.314,35,1,0,0,31-40,Obese,High,65.7,0.8506,Train,High,Diabetes
+1,130.0,60.0,23.0,170.0,28.6,0.692,21,0,0,0,21-30,Overweight,High,37.18,0.3211,Train,Low,No diabetes
+2,84.0,50.0,23.0,76.0,30.4,0.968,21,0,0,0,21-30,Obese,Normal,25.535999999999998,0.1194,Train,Low,No diabetes
+8,120.0,78.0,,,25.0,0.409,64,0,1,1,51+,Normal,Elevated,30.0,0.4503,Train,Medium,No diabetes
+12,84.0,72.0,31.0,,29.7,0.297,46,1,1,0,41-50,Overweight,Normal,24.947999999999997,0.2887,Train,Low,Diabetes
+0,139.0,62.0,17.0,210.0,22.1,0.207,21,0,0,0,21-30,Normal,High,30.719,0.16,Train,Low,No diabetes
+9,91.0,68.0,,,24.2,0.2,58,0,1,1,51+,Normal,Normal,22.022,0.1685,Train,Low,No diabetes
+2,91.0,62.0,,,27.3,0.525,22,0,1,1,21-30,Overweight,Normal,24.843000000000004,0.1007,Test,Low,No diabetes
+3,99.0,54.0,19.0,86.0,25.6,0.154,24,0,0,0,21-30,Overweight,Normal,25.344,0.0727,Train,Low,No diabetes
+3,163.0,70.0,18.0,105.0,31.6,0.268,28,1,0,0,21-30,Obese,High,51.508,0.6846,Train,High,Diabetes
+9,145.0,88.0,34.0,165.0,30.3,0.771,53,1,0,0,51+,Obese,High,43.935,0.7946,Train,High,Diabetes
+7,125.0,86.0,,,37.6,0.304,51,0,1,1,51+,Obese,Elevated,47.0,0.7168,Test,High,No diabetes
+13,76.0,60.0,,,32.8,0.18,41,0,1,1,41-50,Obese,Normal,24.927999999999997,0.255,Train,Low,No diabetes
+6,129.0,90.0,7.0,326.0,19.6,0.582,60,0,0,0,51+,Normal,High,25.284000000000002,0.2902,Train,Low,No diabetes
+2,68.0,70.0,32.0,66.0,25.0,0.187,25,0,0,0,21-30,Normal,Normal,17.0,0.019,Train,Low,No diabetes
+3,124.0,80.0,33.0,130.0,33.2,0.305,26,0,0,0,21-30,Obese,Elevated,41.168,0.3502,Train,Medium,No diabetes
+6,114.0,,,,,0.189,26,0,1,1,21-30,,Elevated,,0.3585,Train,Medium,No diabetes
+9,130.0,70.0,,,34.2,0.652,45,1,1,1,41-50,Obese,High,44.46,0.7821,Train,High,Diabetes
+3,125.0,58.0,,,31.6,0.151,24,0,1,1,21-30,Obese,Elevated,39.5,0.36,Train,Medium,No diabetes
+3,87.0,60.0,18.0,,21.8,0.444,21,0,1,0,21-30,Normal,Normal,18.966,0.0578,Train,Low,No diabetes
+1,97.0,64.0,19.0,82.0,18.2,0.299,21,0,0,0,21-30,Underweight,Normal,17.654,0.0276,Train,Low,No diabetes
+3,116.0,74.0,15.0,105.0,26.3,0.107,24,0,0,0,21-30,Overweight,Elevated,30.508000000000003,0.1309,Test,Low,No diabetes
+0,117.0,66.0,31.0,188.0,30.8,0.493,22,0,0,0,21-30,Obese,Elevated,36.036,0.2096,Train,Low,No diabetes
+0,111.0,65.0,,,24.6,0.66,31,0,1,1,31-40,Normal,Elevated,27.306000000000004,0.1613,Train,Low,No diabetes
+2,122.0,60.0,18.0,106.0,29.8,0.717,22,0,0,0,21-30,Overweight,Elevated,36.356,0.3105,Train,Low,No diabetes
+0,107.0,76.0,,,45.3,0.686,24,0,1,1,21-30,Obese,Elevated,48.471,0.5719,Test,Medium,No diabetes
+1,86.0,66.0,52.0,65.0,41.3,0.917,29,0,0,0,21-30,Obese,Normal,35.518,0.3102,Test,Low,No diabetes
+6,91.0,,,,29.8,0.501,31,0,1,1,31-40,Overweight,Normal,27.118000000000002,0.1953,Test,Low,No diabetes
+1,77.0,56.0,30.0,56.0,33.3,1.251,24,0,0,0,21-30,Obese,Normal,25.641,0.1453,Train,Low,No diabetes
+4,132.0,,,,32.9,0.302,23,1,1,1,21-30,Obese,High,43.428000000000004,0.5108,Test,Medium,Diabetes
+0,105.0,90.0,,,29.6,0.197,46,0,1,1,41-50,Overweight,Elevated,31.08,0.1596,Train,Low,No diabetes
+0,57.0,60.0,,,21.7,0.735,67,0,1,1,51+,Normal,Normal,12.368999999999998,0.0275,Test,Low,No diabetes
+0,127.0,80.0,37.0,210.0,36.3,0.804,23,0,0,0,21-30,Obese,High,46.10099999999999,0.483,Train,Medium,No diabetes
+3,129.0,92.0,49.0,155.0,36.4,0.968,32,1,0,0,31-40,Obese,High,46.955999999999996,0.6498,Train,Medium,Diabetes
+8,100.0,74.0,40.0,215.0,39.4,0.661,43,1,0,0,41-50,Obese,Normal,39.4,0.5518,Train,Medium,Diabetes
+3,128.0,72.0,25.0,190.0,32.4,0.549,27,1,0,0,21-30,Obese,High,41.472,0.4266,Train,Medium,Diabetes
+10,90.0,85.0,32.0,,34.9,0.825,56,1,1,0,51+,Obese,Normal,31.41,0.569,Train,Medium,Diabetes
+4,84.0,90.0,23.0,56.0,39.5,0.159,25,0,0,0,21-30,Obese,Normal,33.18,0.1647,Test,Low,No diabetes
+1,88.0,78.0,29.0,76.0,32.0,0.365,29,0,0,0,21-30,Obese,Normal,28.16,0.0909,Train,Low,No diabetes
+8,186.0,90.0,35.0,225.0,34.5,0.423,37,1,0,0,31-40,Obese,High,64.17,0.941,Train,High,Diabetes
+5,187.0,76.0,27.0,207.0,43.6,1.034,53,1,0,0,51+,Obese,High,81.532,0.9859,Train,High,Diabetes
+4,131.0,68.0,21.0,166.0,33.1,0.16,28,0,0,0,21-30,Obese,High,43.361000000000004,0.4158,Train,Medium,No diabetes
+1,164.0,82.0,43.0,67.0,32.8,0.341,50,0,0,0,41-50,Obese,High,53.792,0.7502,Train,High,No diabetes
+4,189.0,110.0,31.0,,28.5,0.68,37,0,1,0,31-40,Overweight,High,53.865,0.9212,Train,High,No diabetes
+1,116.0,70.0,28.0,,27.4,0.204,21,0,1,0,21-30,Overweight,Elevated,31.783999999999995,0.1851,Train,Low,No diabetes
+3,84.0,68.0,30.0,106.0,31.9,0.591,25,0,0,0,21-30,Obese,Normal,26.796,0.1119,Train,Low,No diabetes
+6,114.0,88.0,,,27.8,0.247,66,0,1,1,51+,Overweight,Elevated,31.692000000000004,0.374,Train,Medium,No diabetes
+1,88.0,62.0,24.0,44.0,29.9,0.422,23,0,0,0,21-30,Overweight,Normal,26.311999999999998,0.0748,Train,Low,No diabetes
+1,84.0,64.0,23.0,115.0,36.9,0.471,28,0,0,0,21-30,Obese,Normal,30.996,0.1383,Test,Low,No diabetes
+7,124.0,70.0,33.0,215.0,25.5,0.161,37,0,0,0,31-40,Overweight,Elevated,31.62,0.2755,Train,Low,No diabetes
+1,97.0,70.0,40.0,,38.1,0.218,30,0,1,0,21-30,Obese,Normal,36.957,0.2782,Train,Low,No diabetes
+8,110.0,76.0,,,27.8,0.237,58,0,1,1,51+,Overweight,Elevated,30.58,0.3674,Train,Medium,No diabetes
+11,103.0,68.0,40.0,,46.2,0.126,42,0,1,0,41-50,Obese,Elevated,47.586000000000006,0.7884,Test,High,No diabetes
+11,85.0,74.0,,,30.1,0.3,35,0,1,1,31-40,Obese,Normal,25.585,0.2276,Train,Low,No diabetes
+6,125.0,76.0,,,33.8,0.121,54,1,1,1,51+,Obese,Elevated,42.25,0.5774,Test,Medium,Diabetes
+0,198.0,66.0,32.0,274.0,41.3,0.502,28,1,0,0,21-30,Obese,High,81.774,0.9565,Train,High,Diabetes
+1,87.0,68.0,34.0,77.0,37.6,0.401,24,0,0,0,21-30,Obese,Normal,32.712,0.1487,Train,Low,No diabetes
+6,99.0,60.0,19.0,54.0,26.9,0.497,32,0,0,0,31-40,Overweight,Normal,26.631,0.1597,Test,Low,No diabetes
+0,91.0,80.0,,,32.4,0.601,27,0,1,1,21-30,Obese,Normal,29.484,0.1453,Train,Low,No diabetes
+2,95.0,54.0,14.0,88.0,26.1,0.748,22,0,0,0,21-30,Overweight,Normal,24.795,0.0966,Train,Low,No diabetes
+1,99.0,72.0,30.0,18.0,38.6,0.412,21,0,0,0,21-30,Obese,Normal,38.214,0.2316,Train,Low,No diabetes
+6,92.0,62.0,32.0,126.0,32.0,0.085,46,0,0,0,41-50,Obese,Normal,29.44,0.1691,Train,Low,No diabetes
+4,154.0,72.0,29.0,126.0,31.3,0.338,37,0,0,0,31-40,Obese,High,48.202,0.6656,Train,High,No diabetes
+0,121.0,66.0,30.0,165.0,34.3,0.203,33,1,0,0,31-40,Obese,Elevated,41.50299999999999,0.2847,Train,Low,Diabetes
+3,78.0,70.0,,,32.5,0.27,39,0,1,1,31-40,Obese,Normal,25.35,0.111,Test,Low,No diabetes
+2,130.0,96.0,,,22.6,0.268,21,0,1,1,21-30,Normal,High,29.38,0.1878,Train,Low,No diabetes
+3,111.0,58.0,31.0,44.0,29.5,0.43,22,0,0,0,21-30,Overweight,Elevated,32.745,0.1975,Train,Low,No diabetes
+2,98.0,60.0,17.0,120.0,34.7,0.198,22,0,0,0,21-30,Obese,Normal,34.006,0.1501,Train,Low,No diabetes
+1,143.0,86.0,30.0,330.0,30.1,0.892,23,0,0,0,21-30,Obese,High,43.043,0.5178,Train,Medium,No diabetes
+1,119.0,44.0,47.0,63.0,35.5,0.28,25,0,0,0,21-30,Obese,Elevated,42.245,0.3308,Train,Medium,No diabetes
+6,108.0,44.0,20.0,130.0,24.0,0.813,35,0,0,0,31-40,Normal,Elevated,25.92,0.226,Train,Low,No diabetes
+2,118.0,80.0,,,42.9,0.693,21,1,1,1,21-30,Obese,Elevated,50.622,0.6559,Train,Medium,Diabetes
+10,133.0,68.0,,,27.0,0.245,36,0,1,1,31-40,Overweight,High,35.91,0.5613,Train,Medium,No diabetes
+2,197.0,70.0,99.0,,34.7,0.575,62,1,1,0,51+,Obese,High,68.35900000000001,0.9748,Train,High,Diabetes
+0,151.0,90.0,46.0,,42.1,0.371,21,1,1,0,21-30,Obese,High,63.571000000000005,0.8163,Train,High,Diabetes
+6,109.0,60.0,27.0,,25.0,0.206,27,0,1,0,21-30,Normal,Elevated,27.25,0.2032,Train,Low,No diabetes
+12,121.0,78.0,17.0,,26.5,0.259,62,0,1,0,51+,Overweight,Elevated,32.065,0.5958,Train,Medium,No diabetes
+8,100.0,76.0,,,38.7,0.19,42,0,1,1,41-50,Obese,Normal,38.7,0.4884,Train,Medium,No diabetes
+8,124.0,76.0,24.0,600.0,28.7,0.687,52,1,0,0,51+,Overweight,Elevated,35.587999999999994,0.5269,Test,Medium,Diabetes
+1,93.0,56.0,11.0,,22.5,0.417,22,0,1,0,21-30,Normal,Normal,20.925,0.0628,Train,Low,No diabetes
+8,143.0,66.0,,,34.9,0.129,41,1,1,1,41-50,Obese,High,49.907,0.7729,Train,High,Diabetes
+6,103.0,66.0,,,24.3,0.249,29,0,1,1,21-30,Normal,Elevated,25.029,0.1458,Train,Low,No diabetes
+3,176.0,86.0,27.0,156.0,33.3,1.154,52,1,0,0,51+,Obese,High,58.60799999999999,0.9309,Train,High,Diabetes
+0,73.0,,,,21.1,0.342,25,0,1,1,21-30,Normal,Normal,15.403000000000002,0.0188,Test,Low,No diabetes
+11,111.0,84.0,40.0,,46.8,0.925,45,1,1,0,41-50,Obese,Elevated,51.94799999999999,0.9206,Train,High,Diabetes
+2,112.0,78.0,50.0,140.0,39.4,0.175,24,0,0,0,21-30,Obese,Elevated,44.128,0.3386,Train,Medium,No diabetes
+3,132.0,80.0,,,34.4,0.402,44,1,1,1,41-50,Obese,High,45.408,0.6105,Train,Medium,Diabetes
+2,82.0,52.0,22.0,115.0,28.5,1.699,25,0,0,0,21-30,Overweight,Normal,23.37,0.1755,Test,Low,No diabetes
+6,123.0,72.0,45.0,230.0,33.6,0.733,34,0,0,0,31-40,Obese,Elevated,41.328,0.5627,Train,Medium,No diabetes
+0,188.0,82.0,14.0,185.0,32.0,0.682,22,1,0,0,21-30,Obese,High,60.16,0.8527,Train,High,Diabetes
+0,67.0,76.0,,,45.3,0.194,46,0,1,1,41-50,Obese,Normal,30.351,0.1874,Test,Low,No diabetes
+1,89.0,24.0,19.0,25.0,27.8,0.559,21,0,0,0,21-30,Overweight,Normal,24.742000000000004,0.0757,Train,Low,No diabetes
+1,173.0,74.0,,,36.8,0.088,38,1,1,1,31-40,Obese,High,63.663999999999994,0.8533,Train,High,Diabetes
+1,109.0,38.0,18.0,120.0,23.1,0.407,26,0,0,0,21-30,Normal,Elevated,25.179000000000002,0.0893,Train,Low,No diabetes
+1,108.0,88.0,19.0,,27.1,0.4,24,0,1,0,21-30,Overweight,Elevated,29.268,0.1582,Train,Low,No diabetes
+6,96.0,,,,23.7,0.19,28,0,1,1,21-30,Normal,Normal,22.752,0.0998,Train,Low,No diabetes
+1,124.0,74.0,36.0,,27.8,0.1,30,0,1,0,21-30,Overweight,Elevated,34.472,0.251,Train,Low,No diabetes
+7,150.0,78.0,29.0,126.0,35.2,0.692,54,1,0,0,51+,Obese,High,52.8,0.8596,Train,High,Diabetes
+4,183.0,,,,28.4,0.212,36,1,1,1,31-40,Overweight,High,51.972,0.8467,Train,High,Diabetes
+1,124.0,60.0,32.0,,35.8,0.514,21,0,1,0,21-30,Obese,Elevated,44.391999999999996,0.5134,Train,Medium,No diabetes
+1,181.0,78.0,42.0,293.0,40.0,1.258,22,1,0,0,21-30,Obese,High,72.4,0.9527,Train,High,Diabetes
+1,92.0,62.0,25.0,41.0,19.5,0.482,25,0,0,0,21-30,Normal,Normal,17.94,0.033,Train,Low,No diabetes
+0,152.0,82.0,39.0,272.0,41.5,0.27,27,0,0,0,21-30,Obese,High,63.08,0.7343,Train,High,No diabetes
+1,111.0,62.0,13.0,182.0,24.0,0.138,23,0,0,0,21-30,Normal,Elevated,26.64,0.0745,Train,Low,No diabetes
+3,106.0,54.0,21.0,158.0,30.9,0.292,24,0,0,0,21-30,Obese,Elevated,32.754,0.1715,Train,Low,No diabetes
+3,174.0,58.0,22.0,194.0,32.9,0.593,36,1,0,0,31-40,Obese,High,57.245999999999995,0.8576,Train,High,Diabetes
+7,168.0,88.0,42.0,321.0,38.2,0.787,40,1,0,0,31-40,Obese,High,64.176,0.9381,Train,High,Diabetes
+6,105.0,80.0,28.0,,32.5,0.878,26,0,1,0,21-30,Obese,Elevated,34.125,0.46,Train,Medium,No diabetes
+11,138.0,74.0,26.0,144.0,36.1,0.557,50,1,0,0,41-50,Obese,High,49.818000000000005,0.8435,Train,High,Diabetes
+3,106.0,72.0,,,25.8,0.207,27,0,1,1,21-30,Overweight,Elevated,27.348000000000003,0.1304,Test,Low,No diabetes
+6,117.0,96.0,,,28.7,0.157,30,0,1,1,21-30,Overweight,Elevated,33.579,0.2908,Train,Low,No diabetes
+2,68.0,62.0,13.0,15.0,20.1,0.257,23,0,0,0,21-30,Normal,Normal,13.668000000000001,0.0118,Train,Low,No diabetes
+9,112.0,82.0,24.0,,28.2,1.282,50,1,1,0,41-50,Overweight,Elevated,31.584,0.6649,Test,High,Diabetes
+0,119.0,,,,32.4,0.141,24,1,1,1,21-30,Obese,Elevated,38.556,0.2489,Train,Low,Diabetes
+2,112.0,86.0,42.0,160.0,38.4,0.246,28,0,0,0,21-30,Obese,Elevated,43.008,0.334,Train,Medium,No diabetes
+2,92.0,76.0,20.0,,24.2,1.698,28,0,1,0,21-30,Normal,Normal,22.264,0.2314,Train,Low,No diabetes
+6,183.0,94.0,,,40.8,1.461,45,0,1,1,41-50,Obese,High,74.664,0.9886,Train,High,No diabetes
+0,94.0,70.0,27.0,115.0,43.5,0.347,21,0,0,0,21-30,Obese,Normal,40.89,0.2579,Train,Low,No diabetes
+2,108.0,64.0,,,30.8,0.158,21,0,1,1,21-30,Obese,Elevated,33.264,0.1824,Train,Low,No diabetes
+4,90.0,88.0,47.0,54.0,37.7,0.362,29,0,0,0,21-30,Obese,Normal,33.93000000000001,0.2162,Train,Low,No diabetes
+0,125.0,68.0,,,24.7,0.206,21,0,1,1,21-30,Normal,Elevated,30.875,0.1617,Train,Low,No diabetes
+0,132.0,78.0,,,32.4,0.393,21,0,1,1,21-30,Obese,High,42.768,0.4009,Train,Medium,No diabetes
+5,128.0,80.0,,,34.6,0.144,45,0,1,1,41-50,Obese,High,44.288000000000004,0.5739,Train,Medium,No diabetes
+4,94.0,65.0,22.0,,24.7,0.148,21,0,1,0,21-30,Normal,Normal,23.217999999999996,0.0849,Test,Low,No diabetes
+7,114.0,64.0,,,27.4,0.732,34,1,1,1,31-40,Overweight,Elevated,31.236,0.4115,Test,Medium,Diabetes
+0,102.0,78.0,40.0,90.0,34.5,0.238,24,0,0,0,21-30,Obese,Elevated,35.19,0.1472,Train,Low,No diabetes
+2,111.0,60.0,,,26.2,0.343,23,0,1,1,21-30,Overweight,Elevated,29.081999999999997,0.1604,Train,Low,No diabetes
+1,128.0,82.0,17.0,183.0,27.5,0.115,22,0,0,0,21-30,Overweight,High,35.2,0.1756,Train,Low,No diabetes
+10,92.0,62.0,,,25.9,0.167,31,0,1,1,31-40,Overweight,Normal,23.827999999999996,0.1617,Train,Low,No diabetes
+13,104.0,72.0,,,31.2,0.465,38,1,1,1,31-40,Obese,Elevated,32.448,0.5192,Test,Medium,Diabetes
+5,104.0,74.0,,,28.8,0.153,48,0,1,1,41-50,Overweight,Elevated,29.952,0.229,Train,Low,No diabetes
+2,94.0,76.0,18.0,66.0,31.6,0.649,23,0,0,0,21-30,Obese,Normal,29.704,0.1395,Test,Low,No diabetes
+7,97.0,76.0,32.0,91.0,40.9,0.871,32,1,0,0,31-40,Obese,Normal,39.672999999999995,0.5462,Train,Medium,Diabetes
+1,100.0,74.0,12.0,46.0,19.5,0.149,28,0,0,0,21-30,Normal,Normal,19.5,0.0329,Train,Low,No diabetes
+0,102.0,86.0,17.0,105.0,29.3,0.695,27,0,0,0,21-30,Overweight,Elevated,29.886,0.1306,Train,Low,No diabetes
+4,128.0,70.0,,,34.3,0.303,24,0,1,1,21-30,Obese,High,43.903999999999996,0.5127,Train,Medium,No diabetes
+6,147.0,80.0,,,29.5,0.178,50,1,1,1,41-50,Overweight,High,43.365,0.6749,Train,High,Diabetes
+4,90.0,,,,28.0,0.61,31,0,1,1,31-40,Overweight,Normal,25.2,0.1465,Train,Low,No diabetes
+3,103.0,72.0,30.0,152.0,27.6,0.73,27,0,0,0,21-30,Overweight,Elevated,28.428,0.1646,Train,Low,No diabetes
+2,157.0,74.0,35.0,440.0,39.4,0.134,30,0,0,0,21-30,Obese,High,61.858000000000004,0.7543,Train,High,No diabetes
+1,167.0,74.0,17.0,144.0,23.4,0.447,33,1,0,0,31-40,Normal,High,39.077999999999996,0.5203,Train,Medium,Diabetes
+0,179.0,50.0,36.0,159.0,37.8,0.455,22,1,0,0,21-30,Obese,High,67.66199999999999,0.8706,Train,High,Diabetes
+11,136.0,84.0,35.0,130.0,28.3,0.26,42,1,0,0,41-50,Overweight,High,38.488,0.5945,Train,Medium,Diabetes
+0,107.0,60.0,25.0,,26.4,0.133,23,0,1,0,21-30,Overweight,Elevated,28.247999999999998,0.1113,Train,Low,No diabetes
+1,91.0,54.0,25.0,100.0,25.2,0.234,23,0,0,0,21-30,Overweight,Normal,22.932,0.0449,Test,Low,No diabetes
+1,117.0,60.0,23.0,106.0,33.8,0.466,27,0,0,0,21-30,Obese,Elevated,39.54599999999999,0.3003,Train,Low,No diabetes
+5,123.0,74.0,40.0,77.0,34.1,0.269,28,0,0,0,21-30,Obese,Elevated,41.943000000000005,0.4207,Train,Medium,No diabetes
+2,120.0,54.0,,,26.8,0.455,27,0,1,1,21-30,Overweight,Elevated,32.16,0.2585,Train,Low,No diabetes
+1,106.0,70.0,28.0,135.0,34.2,0.142,22,0,0,0,21-30,Obese,Elevated,36.252,0.1625,Train,Low,No diabetes
+2,155.0,52.0,27.0,540.0,38.7,0.24,25,1,0,0,21-30,Obese,High,59.985,0.7382,Train,High,Diabetes
+2,101.0,58.0,35.0,90.0,21.8,0.155,22,0,0,0,21-30,Normal,Elevated,22.018,0.0479,Train,Low,No diabetes
+1,120.0,80.0,48.0,200.0,38.9,1.162,41,0,0,0,41-50,Obese,Elevated,46.68,0.6538,Train,Medium,No diabetes
+11,127.0,106.0,,,39.0,0.19,51,0,1,1,51+,Obese,High,49.53,0.807,Train,High,No diabetes
+3,80.0,82.0,31.0,70.0,34.2,1.292,27,1,0,0,21-30,Obese,Normal,27.36,0.2095,Train,Low,Diabetes
+10,162.0,84.0,,,27.7,0.182,54,0,1,1,51+,Overweight,High,44.873999999999995,0.8357,Test,High,No diabetes
+1,199.0,76.0,43.0,,42.9,1.394,22,1,1,0,21-30,Obese,High,85.37100000000001,0.9901,Train,High,Diabetes
+8,167.0,106.0,46.0,231.0,37.6,0.165,43,1,0,0,41-50,Obese,High,62.792,0.8952,Train,High,Diabetes
+9,145.0,80.0,46.0,130.0,37.9,0.637,40,1,0,0,31-40,Obese,High,54.955,0.8691,Train,High,Diabetes
+6,115.0,60.0,39.0,,33.7,0.245,40,1,1,0,31-40,Obese,Elevated,38.755,0.507,Train,Medium,Diabetes
+1,112.0,80.0,45.0,132.0,34.8,0.217,24,0,0,0,21-30,Obese,Elevated,38.97599999999999,0.2247,Train,Low,No diabetes
+4,145.0,82.0,18.0,,32.5,0.235,70,1,1,0,51+,Obese,High,47.125,0.7667,Train,High,Diabetes
+10,111.0,70.0,27.0,,27.5,0.141,40,1,1,0,31-40,Overweight,Elevated,30.525,0.378,Train,Medium,Diabetes
+6,98.0,58.0,33.0,190.0,34.0,0.43,43,0,0,0,41-50,Obese,Normal,33.32,0.2999,Train,Low,No diabetes
+9,154.0,78.0,30.0,100.0,30.9,0.164,45,0,0,0,41-50,Obese,High,47.58599999999999,0.7544,Train,High,No diabetes
+6,165.0,68.0,26.0,168.0,33.6,0.631,49,0,0,0,41-50,Obese,High,55.44,0.8837,Train,High,No diabetes
+1,99.0,58.0,10.0,,25.4,0.551,21,0,1,0,21-30,Overweight,Normal,25.146,0.1144,Train,Low,No diabetes
+10,68.0,106.0,23.0,49.0,35.5,0.285,47,0,0,0,41-50,Obese,Normal,24.14,0.1593,Test,Low,No diabetes
+3,123.0,100.0,35.0,240.0,57.3,0.88,22,0,0,0,21-30,Obese,Elevated,70.479,0.9103,Train,High,No diabetes
+8,91.0,82.0,,,35.6,0.587,68,0,1,1,51+,Obese,Normal,32.396,0.4936,Test,Medium,No diabetes
+6,195.0,70.0,,,30.9,0.328,31,1,1,1,31-40,Obese,High,60.255,0.9379,Train,High,Diabetes
+9,156.0,86.0,,,24.8,0.23,53,1,1,1,51+,Normal,High,38.688,0.731,Train,High,Diabetes
+0,93.0,60.0,,,35.3,0.263,25,0,1,1,21-30,Obese,Normal,32.82899999999999,0.1576,Train,Low,No diabetes
+3,121.0,52.0,,,36.0,0.127,25,1,1,1,21-30,Obese,Elevated,43.56,0.4345,Test,Medium,Diabetes
+2,101.0,58.0,17.0,265.0,24.2,0.614,23,0,0,0,21-30,Normal,Elevated,24.441999999999997,0.0883,Test,Low,No diabetes
+2,56.0,56.0,28.0,45.0,24.2,0.332,22,0,0,0,21-30,Normal,Normal,13.552,0.0123,Train,Low,No diabetes
+0,162.0,76.0,36.0,,49.6,0.364,26,1,1,0,21-30,Obese,High,80.352,0.9425,Train,High,Diabetes
+0,95.0,64.0,39.0,105.0,44.6,0.366,22,0,0,0,21-30,Obese,Normal,42.37,0.303,Train,Low,No diabetes
+4,125.0,80.0,,,32.3,0.536,27,1,1,1,21-30,Obese,Elevated,40.37499999999999,0.4884,Train,Medium,Diabetes
+5,136.0,82.0,,,,0.64,69,0,1,1,51+,,High,,0.767,Train,High,No diabetes
+2,129.0,74.0,26.0,205.0,33.2,0.591,25,0,0,0,21-30,Obese,High,42.828,0.4323,Train,Medium,No diabetes
+3,130.0,64.0,,,23.1,0.314,22,0,1,1,21-30,Normal,High,30.03,0.2385,Train,Low,No diabetes
+1,107.0,50.0,19.0,,28.3,0.181,29,0,1,0,21-30,Overweight,Elevated,30.281,0.1648,Train,Low,No diabetes
+1,140.0,74.0,26.0,180.0,24.1,0.828,23,0,0,0,21-30,Normal,High,33.74,0.3321,Train,Medium,No diabetes
+1,144.0,82.0,46.0,180.0,46.1,0.335,46,1,0,0,41-50,Obese,High,66.384,0.8361,Train,High,Diabetes
+8,107.0,80.0,,,24.6,0.856,34,0,1,1,31-40,Normal,Elevated,26.322000000000003,0.3201,Train,Low,No diabetes
+13,158.0,114.0,,,42.3,0.257,44,1,1,1,41-50,Obese,High,66.834,0.96,Train,High,Diabetes
+2,121.0,70.0,32.0,95.0,39.1,0.886,23,0,0,0,21-30,Obese,Elevated,47.31100000000001,0.5782,Train,Medium,No diabetes
+7,129.0,68.0,49.0,125.0,38.5,0.439,43,1,0,0,41-50,Obese,High,49.665,0.7292,Train,High,Diabetes
+2,90.0,60.0,,,23.5,0.191,25,0,1,1,21-30,Normal,Normal,21.15,0.0519,Train,Low,No diabetes
+7,142.0,90.0,24.0,480.0,30.4,0.128,43,1,0,0,41-50,Obese,High,43.168,0.5564,Train,Medium,Diabetes
+3,169.0,74.0,19.0,125.0,29.9,0.268,31,1,0,0,31-40,Overweight,High,50.53099999999999,0.7042,Train,High,Diabetes
+0,99.0,,,,25.0,0.253,22,0,1,1,21-30,Normal,Normal,24.75,0.0682,Test,Low,No diabetes
+4,127.0,88.0,11.0,155.0,34.5,0.598,28,0,0,0,21-30,Obese,High,43.815,0.4986,Test,Medium,No diabetes
+4,118.0,70.0,,,44.5,0.904,26,0,1,1,21-30,Obese,Elevated,52.51,0.7902,Test,High,No diabetes
+2,122.0,76.0,27.0,200.0,35.9,0.483,26,0,0,0,21-30,Obese,Elevated,43.798,0.4111,Test,Medium,No diabetes
+6,125.0,78.0,31.0,,27.6,0.565,49,1,1,0,41-50,Overweight,Elevated,34.5,0.5369,Train,Medium,Diabetes
+1,168.0,88.0,29.0,,35.0,0.905,52,1,1,0,51+,Obese,High,58.8,0.9197,Train,High,Diabetes
+2,129.0,,,,38.5,0.304,41,0,1,1,41-50,Obese,High,49.665,0.6322,Train,Medium,No diabetes
+4,110.0,76.0,20.0,100.0,28.4,0.118,27,0,0,0,21-30,Overweight,Elevated,31.24,0.1482,Train,Low,No diabetes
+6,80.0,80.0,36.0,,39.8,0.177,28,0,1,0,21-30,Obese,Normal,31.84,0.268,Train,Low,No diabetes
+10,115.0,,,,,0.261,30,1,1,1,21-30,,Elevated,,0.5041,Train,Medium,Diabetes
+2,127.0,46.0,21.0,335.0,34.4,0.176,22,0,0,0,21-30,Obese,High,43.688,0.3529,Train,Medium,No diabetes
+9,164.0,78.0,,,32.8,0.148,45,1,1,1,41-50,Obese,High,53.792,0.8802,Train,High,Diabetes
+2,93.0,64.0,32.0,160.0,38.0,0.674,23,1,0,0,21-30,Obese,Normal,35.34,0.2478,Train,Low,Diabetes
+3,158.0,64.0,13.0,387.0,31.2,0.295,24,0,0,0,21-30,Obese,High,49.29599999999999,0.6181,Train,Medium,No diabetes
+5,126.0,78.0,27.0,22.0,29.6,0.439,40,0,0,0,31-40,Overweight,High,37.29600000000001,0.4069,Train,Medium,No diabetes
+10,129.0,62.0,36.0,,41.2,0.441,38,1,1,0,31-40,Obese,High,53.148,0.877,Test,High,Diabetes
+0,134.0,58.0,20.0,291.0,26.4,0.352,21,0,0,0,21-30,Overweight,High,35.376,0.2205,Test,Low,No diabetes
+3,102.0,74.0,,,29.5,0.121,32,0,1,1,31-40,Overweight,Elevated,30.09,0.1566,Train,Low,No diabetes
+7,187.0,50.0,33.0,392.0,33.9,0.826,34,1,0,0,31-40,Obese,High,63.393,0.9554,Train,High,Diabetes
+3,173.0,78.0,39.0,185.0,33.8,0.97,31,1,0,0,31-40,Obese,High,58.474,0.8921,Train,High,Diabetes
+10,94.0,72.0,18.0,,23.1,0.595,56,0,1,0,51+,Normal,Normal,21.714000000000002,0.2642,Train,Low,No diabetes
+1,108.0,60.0,46.0,178.0,35.5,0.415,24,0,0,0,21-30,Obese,Elevated,38.34,0.2522,Train,Low,No diabetes
+5,97.0,76.0,27.0,,35.6,0.378,52,1,1,0,51+,Obese,Normal,34.532000000000004,0.408,Train,Medium,Diabetes
+4,83.0,86.0,19.0,,29.3,0.317,34,0,1,0,31-40,Overweight,Normal,24.319000000000003,0.1137,Train,Low,No diabetes
+1,114.0,66.0,36.0,200.0,38.1,0.289,21,0,0,0,21-30,Obese,Elevated,43.434000000000005,0.3175,Train,Low,No diabetes
+1,149.0,68.0,29.0,127.0,29.3,0.349,42,1,0,0,41-50,Overweight,High,43.657,0.51,Test,Medium,Diabetes
+5,117.0,86.0,30.0,105.0,39.1,0.251,42,0,0,0,41-50,Obese,Elevated,45.747,0.5228,Train,Medium,No diabetes
+1,111.0,94.0,,,32.8,0.265,45,0,1,1,41-50,Obese,Elevated,36.407999999999994,0.2826,Test,Low,No diabetes
+4,112.0,78.0,40.0,,39.4,0.236,38,0,1,0,31-40,Obese,Elevated,44.128,0.5531,Train,Medium,No diabetes
+1,116.0,78.0,29.0,180.0,36.1,0.496,25,0,0,0,21-30,Obese,Elevated,41.876000000000005,0.3345,Train,Medium,No diabetes
+0,141.0,84.0,26.0,,32.4,0.433,22,0,1,0,21-30,Obese,High,45.684,0.5325,Train,Medium,No diabetes
+2,175.0,88.0,,,22.9,0.326,22,0,1,1,21-30,Normal,High,40.074999999999996,0.6159,Train,Medium,No diabetes
+2,92.0,52.0,,,30.1,0.141,22,0,1,1,21-30,Obese,Normal,27.692000000000004,0.1009,Train,Low,No diabetes
+3,130.0,78.0,23.0,79.0,28.4,0.323,34,1,0,0,31-40,Overweight,High,36.92,0.3178,Train,Low,Diabetes
+8,120.0,86.0,,,28.4,0.259,22,1,1,1,21-30,Overweight,Elevated,34.08,0.3613,Train,Medium,Diabetes
+2,174.0,88.0,37.0,120.0,44.5,0.646,24,1,0,0,21-30,Obese,High,77.43,0.9391,Train,High,Diabetes
+2,106.0,56.0,27.0,165.0,29.0,0.426,22,0,0,0,21-30,Overweight,Elevated,30.74,0.144,Train,Low,No diabetes
+2,105.0,75.0,,,23.3,0.56,53,0,1,1,51+,Normal,Elevated,24.465,0.1632,Test,Low,No diabetes
+4,95.0,60.0,32.0,,35.4,0.284,28,0,1,0,21-30,Obese,Normal,33.63,0.2799,Train,Low,No diabetes
+0,126.0,86.0,27.0,120.0,27.4,0.515,21,0,0,0,21-30,Overweight,High,34.523999999999994,0.2026,Test,Low,No diabetes
+8,65.0,72.0,23.0,,32.0,0.6,42,0,1,0,41-50,Obese,Normal,20.8,0.1635,Train,Low,No diabetes
+2,99.0,60.0,17.0,160.0,36.6,0.453,21,0,0,0,21-30,Obese,Normal,36.234,0.2195,Train,Low,No diabetes
+1,102.0,74.0,,,39.5,0.293,42,1,1,1,41-50,Obese,Elevated,40.29,0.3681,Train,Medium,Diabetes
+11,120.0,80.0,37.0,150.0,42.3,0.785,48,1,0,0,41-50,Obese,Elevated,50.76,0.8594,Test,High,Diabetes
+3,102.0,44.0,20.0,94.0,30.8,0.4,26,0,0,0,21-30,Obese,Elevated,31.416,0.1702,Train,Low,No diabetes
+1,109.0,58.0,18.0,116.0,28.5,0.219,22,0,0,0,21-30,Overweight,Elevated,31.065,0.1157,Test,Low,No diabetes
+9,140.0,94.0,,,32.7,0.734,45,1,1,1,41-50,Obese,High,45.78,0.8225,Test,High,Diabetes
+13,153.0,88.0,37.0,140.0,40.6,1.174,39,0,0,0,31-40,Obese,High,62.118,0.9673,Train,High,No diabetes
+12,100.0,84.0,33.0,105.0,30.0,0.488,46,0,0,0,41-50,Overweight,Normal,30.0,0.3763,Test,Medium,No diabetes
+1,147.0,94.0,41.0,,49.3,0.358,27,1,1,0,21-30,Obese,High,72.47099999999999,0.9045,Test,High,Diabetes
+1,81.0,74.0,41.0,57.0,46.3,1.096,32,0,0,0,31-40,Obese,Normal,37.503,0.4277,Train,Medium,No diabetes
+3,187.0,70.0,22.0,200.0,36.4,0.408,36,1,0,0,31-40,Obese,High,68.068,0.9222,Train,High,Diabetes
+6,162.0,62.0,,,24.3,0.178,50,1,1,1,41-50,Normal,High,39.366,0.6978,Train,High,Diabetes
+4,136.0,70.0,,,31.2,1.182,22,1,1,1,21-30,Obese,High,42.431999999999995,0.7003,Train,High,Diabetes
+1,121.0,78.0,39.0,74.0,39.0,0.261,28,0,0,0,21-30,Obese,Elevated,47.19,0.4168,Train,Medium,No diabetes
+3,108.0,62.0,24.0,,26.0,0.223,25,0,1,0,21-30,Overweight,Elevated,28.08,0.1614,Train,Low,No diabetes
+0,181.0,88.0,44.0,510.0,43.3,0.222,26,1,0,0,21-30,Obese,High,78.37299999999999,0.9059,Train,High,Diabetes
+8,154.0,78.0,32.0,,32.4,0.443,45,1,1,0,41-50,Obese,High,49.895999999999994,0.8661,Train,High,Diabetes
+1,128.0,88.0,39.0,110.0,36.5,1.057,37,1,0,0,31-40,Obese,High,46.72,0.6278,Train,Medium,Diabetes
+7,137.0,90.0,41.0,,32.0,0.391,39,0,1,0,31-40,Obese,High,43.84,0.7081,Test,High,No diabetes
+0,123.0,72.0,,,36.3,0.258,52,1,1,1,51+,Obese,Elevated,44.648999999999994,0.4892,Train,Medium,Diabetes
+1,106.0,76.0,,,37.5,0.197,26,0,1,1,21-30,Obese,Elevated,39.75,0.2879,Train,Low,No diabetes
+6,190.0,92.0,,,35.5,0.278,66,1,1,1,51+,Obese,High,67.45,0.9664,Train,High,Diabetes
+2,88.0,58.0,26.0,16.0,28.4,0.766,22,0,0,0,21-30,Overweight,Normal,24.991999999999997,0.0963,Train,Low,No diabetes
+9,170.0,74.0,31.0,,44.0,0.403,43,1,1,0,41-50,Obese,High,74.8,0.9775,Train,High,Diabetes
+9,89.0,62.0,,,22.5,0.142,33,0,1,1,31-40,Normal,Normal,20.025,0.0967,Train,Low,No diabetes
+10,101.0,76.0,48.0,180.0,32.9,0.171,63,0,0,0,51+,Obese,Elevated,33.229,0.3993,Test,Medium,No diabetes
+2,122.0,70.0,27.0,,36.8,0.34,27,0,1,0,21-30,Obese,Elevated,44.895999999999994,0.5176,Train,Medium,No diabetes
+5,121.0,72.0,23.0,112.0,26.2,0.245,30,0,0,0,21-30,Overweight,Elevated,31.701999999999998,0.2217,Train,Low,No diabetes
+1,126.0,60.0,,,30.1,0.349,47,1,1,1,41-50,Obese,High,37.926,0.3968,Train,Medium,Diabetes
+1,93.0,70.0,31.0,,30.4,0.315,23,0,1,0,21-30,Obese,Normal,28.272,0.1245,Test,Low,No diabetes

@@ -1,0 +1,26 @@
+{
+ "data_quality": {
+  "rows": 768,
+  "columns": 9,
+  "duplicate_rows": 0,
+  "true_nulls": 0,
+  "hidden_missing_zeros": {
+   "Glucose": 5,
+   "BloodPressure": 35,
+   "SkinThickness": 227,
+   "Insulin": 374,
+   "BMI": 11
+  },
+  "hidden_missing_pct": {
+   "Glucose": 0.7,
+   "BloodPressure": 4.6,
+   "SkinThickness": 29.6,
+   "Insulin": 48.7,
+   "BMI": 1.4
+  },
+  "outcome_positive_pct": 34.9
+ },
+ "best_model": "Logistic Regression",
+ "n_train": 614,
+ "n_test": 154
+}

@@ -1,0 +1,16 @@
+// Load powerbi/patients_scored.csv as table 'Patients'; model_metrics.csv, feature_importance.csv, risk_by_group.csv as separate tables.
+// Use Split = "Test" as a page-level filter for any performance visual.
+
+Total Patients = COUNTROWS(Patients)
+Diabetes Rate = DIVIDE(CALCULATE(COUNTROWS(Patients), Patients[Outcome] = 1), [Total Patients])
+Avg Risk Score = AVERAGE(Patients[Risk_Score])
+High Risk Patients = CALCULATE(COUNTROWS(Patients), Patients[Risk_Band] = "High")
+High Risk % = DIVIDE([High Risk Patients], [Total Patients])
+
+// Performance on the held-out test set (threshold 0.5)
+True Positives  = CALCULATE(COUNTROWS(Patients), Patients[Split] = "Test", Patients[Outcome] = 1, Patients[Risk_Score] >= 0.5)
+False Positives = CALCULATE(COUNTROWS(Patients), Patients[Split] = "Test", Patients[Outcome] = 0, Patients[Risk_Score] >= 0.5)
+False Negatives = CALCULATE(COUNTROWS(Patients), Patients[Split] = "Test", Patients[Outcome] = 1, Patients[Risk_Score] < 0.5)
+Precision = DIVIDE([True Positives], [True Positives] + [False Positives])
+Recall    = DIVIDE([True Positives], [True Positives] + [False Negatives])
+F1 Score  = DIVIDE(2 * [Precision] * [Recall], [Precision] + [Recall])

@@ -1,0 +1,12 @@
+Group,Patients,Diabetes_Rate,Dimension
+21-30,417,0.216,AgeGroup
+31-40,157,0.484,AgeGroup
+41-50,113,0.566,AgeGroup
+51+,81,0.469,AgeGroup
+Underweight,4,0.0,BMICategory
+Normal,108,0.065,BMICategory
+Overweight,180,0.244,BMICategory
+Obese,465,0.462,BMICategory
+Normal,209,0.086,GlucoseBand
+Elevated,257,0.28,GlucoseBand
+High,297,0.593,GlucoseBand

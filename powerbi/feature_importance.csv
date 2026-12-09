@@ -1,0 +1,12 @@
+Feature,RF_Importance,LR_AbsCoef
+Glucose_BMI,0.2884,0.0413
+Glucose,0.2119,1.2292
+Age,0.1163,0.1596
+BMI,0.1135,0.745
+DiabetesPedigreeFunction,0.0784,0.3121
+Insulin,0.0545,0.0087
+Pregnancies,0.0465,0.3603
+BloodPressure,0.0421,0.0327
+SkinThickness,0.0366,0.0137
+SkinThickness_missing,0.006,0.0634
+Insulin_missing,0.0057,0.2156
